@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 group-title="Познавательные",Univer (Универ)
+#EXTINF:-1 group-title="Познавательные",Univer Универ
 http://cdn.universmotri.ru/live/smil:mbr.smil/playlist.m3u8
 #EXTINF:-1 group-title="Познавательные",Аква
 http://stitch.teletarget.ru/vintera/aquatv/index.m3u8
