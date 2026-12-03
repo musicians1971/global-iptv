@@ -17,6 +17,8 @@ http://online.hiphop.by:9000/8000
 http://radio.gubernia.com:8000/radio4
 #EXTINF:-1 group-title="Радио",Monte Carlo (Монте Карло)
 http://montecarlo.hostingradio.ru/montecarlo96.aacp
+#EXTINF:-1 group-title="Радио",Revolution (Санкт-Петербург)
+http://revolutionradio.ru:8000/live.mp3
 #EXTINF:-1 group-title="Радио",Sfera Music (Украина)
 http://radio.radioshansonplus.com:8000/radio
 #EXTINF:-1 group-title="Радио",Авторадио
@@ -87,8 +89,6 @@ http://icecast-studio21.cdnvideo.ru/KalynaK_1a
 http://radio.rikt.ru:8000/trk-kvant
 #EXTINF:-1 group-title="Радио",Кекс
 http://listen6.myradio24.com:9000/5390
-#EXTINF:-1 group-title="Радио",Книга
-http://bookradio.hostingradio.ru:8069/fm
 #EXTINF:-1 group-title="Радио",Коммерсант
 http://kommersant77.hostingradio.ru:8016/kommersant128.mp3
 #EXTINF:-1 group-title="Радио",Компот
@@ -111,8 +111,6 @@ http://radio-server.imfurry.ru:8000/iceleo192
 http://a2.radioheart.ru:8015/admin
 #EXTINF:-1 group-title="Радио",Максимум
 http://maximum.hostingradio.ru/maximum128.mp3
-#EXTINF:-1 group-title="Радио",Маяк
-http://icecast.vgtrk.cdnvideo.ru/mayakfm
 #EXTINF:-1 group-title="Радио",Мелодия (Воронеж)
 http://icecast.mediaalliance.cdnvideo.ru/mediaalliance
 #EXTINF:-1 group-title="Радио",Милицейская Волна
@@ -125,12 +123,6 @@ http://icecast.vgtrk.cdnvideo.ru/moscowfm128
 http://radio.myudm.ru:10010/efir
 #EXTINF:-1 group-title="Радио",МСМ
 https://tv.streams.baikal-telecom.net/MCM/index.m3u8
-#EXTINF:-1 group-title="Радио",Мята
-http://radio.dline-media.com/myata
-#EXTINF:-1 group-title="Радио",Мята - Gold
-http://radio.dline-media.com/gold
-#EXTINF:-1 group-title="Радио",Мята - Hits
-http://radio.dline-media.com/myata_hits
 #EXTINF:-1 group-title="Радио",На семи холмах
 http://emgregion.hostingradio.ru:8064/moscow.radio7.mp3
 #EXTINF:-1 group-title="Радио",Наше радио
@@ -247,22 +239,18 @@ http://listen6.myradio24.com:9000/50904
 http://radio.mediacdn.ru/fm_na_donu.mp3
 #EXTINF:-1 group-title="Радио",Хит
 http://hitfm.hostingradio.ru/hitfm128.mp3
+#EXTINF:-1 group-title="Радио",Хорошего Настроения (Хабаровск)
+http://188.93.129.110:8000/fm1018
 #EXTINF:-1 group-title="Радио",Центр
 https://centrfm.dc.beltelecom.by/centrfm/livestream/playlist.m3u8
 #EXTINF:-1 group-title="Радио",Чипльдук
 http://radio.4duk.ru/4duk256.mp3
 #EXTINF:-1 group-title="Радио",Шансон
 https://chanson.hostingradio.ru:8041/chanson256.mp3
-#EXTINF:-1 group-title="Радио",Шансон - Без Цензуры
-http://chanson.hostingradio.ru:8041/chanson-uncensored256.mp3
-#EXTINF:-1 group-title="Радио",Шансон - Романтика
-http://chanson.hostingradio.ru:8041/chanson-romantic256.mp3
 #EXTINF:-1 group-title="Радио",Шок (Санкт-Петербург)
 http://spb.radioshock.ru:80/radioshock
 #EXTINF:-1 group-title="Радио",Шоколад
 http://choco.hostingradio.ru:10010/fm
-#EXTINF:-1 group-title="Радио",Шория (Таштагол)
-http://193.254.227.55:8000/Radio-LineIn
 #EXTINF:-1 group-title="Радио",Эльдорадио (Санкт-Петербург)
 http://emgspb.hostingradio.ru/eldoradio128.mp3
 #EXTINF:-1 group-title="Радио",Эрмитаж (Санкт-Петербург)
