@@ -1,3 +1,5 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="Channel9.il" tvg-country="IL" group-title="Новости",9 канал
 https://contact.gostreaming.tv/Con-11/index.m3u8
+#EXTINF:-1 tvg-id="PatefonaTV.il" tvg-country="IL" group-title="Классика",Patefona TV
+https://tv.patefona.com/tv/live.m3u8

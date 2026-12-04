@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="A2.ru" tvg-country="RU" group-title="Сериалы",А2
+http://58.147.140.106:8000/play/a0jj/index.m3u8
 #EXTINF:-1 tvg-id="Balabol.ru" tvg-country="RU" group-title="Сериалы",Балабол
 https://cdn-dvr.ntv.ru/Balabol/index.m3u8
 #EXTINF:-1 tvg-id="Nevskiy.ru" tvg-country="RU" group-title="Сериалы",Невский
