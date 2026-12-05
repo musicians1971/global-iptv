@@ -1,6 +1,8 @@
 #EXTM3U
 #EXTINF:-1 group-title="Документальные",Конгресс
 http://live-3.otcnet.ru/congresstv/index.m3u8
+#EXTINF:-1 group-title="Документальные",Следствие вели...
+https://cdn-dvr.ntv.ru/sledstvie/tracks-v1a1/rewind-240.ts.m3u8
 #EXTINF:-1 tvg-id="discovery-channel" group-title="Документальные",Discovery
 https://stream8.cinerama.uz/1039/index.m3u8
 #EXTINF:-1 tvg-id="365daysTV.ru" tvg-country="RU" group-title="Документальные",365 дней ТВ
@@ -21,5 +23,5 @@ https://stream.smotrim.ru/hls2/fasttv06/playlist_3.m3u8
 https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4804aca3-dd54-43d1-8caa-0b836a76d9e9/manifest.m3u8
 #EXTINF:-1 tvg-id="vijuNature.ru" tvg-country="RU" group-title="Документальные",viju Nature
 https://stream8.cinerama.uz/1228/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="DocuBox.nl" tvg-country="NL" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Документальные",DocuBox
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F28937292062f43eb29b758
+#EXTINF:-1 tvg-id="DocuBox.nl" tvg-country="NL" group-title="Документальные",DocuBox
+https://dash3.antik.sk/live/test_docubox_medium_atk/playlist.m3u8
