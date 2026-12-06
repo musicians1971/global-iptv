@@ -17,6 +17,8 @@ http://online.hiphop.by:9000/8000
 http://radio.gubernia.com:8000/radio4
 #EXTINF:-1 group-title="Радио",Monte Carlo (Монте Карло)
 http://montecarlo.hostingradio.ru/montecarlo96.aacp
+#EXTINF:-1 group-title="Радио",Revolution (Санкт-Петербург)
+http://revolutionradio.ru:8000/live.mp3
 #EXTINF:-1 group-title="Радио",Sfera Music (Украина)
 http://radio.radioshansonplus.com:8000/radio
 #EXTINF:-1 group-title="Радио",Авторадио
@@ -163,6 +165,8 @@ http://radio-spb.rusk.ru:8000/stream
 http://inhold.org:8000/primvolna-artem
 #EXTINF:-1 group-title="Радио",Радио Москвы
 http://icecast.vgtrk.cdnvideo.ru/moscowtalk128
+#EXTINF:-1 group-title="Радио",Радонеж
+https://icecast-radonezh.cdnvideo.ru/rad128
 #EXTINF:-1 group-title="Радио",Рация (Беларусь)
 http://air.racyja.com:8000/racja320
 #EXTINF:-1 group-title="Радио",Ребячья республика (Тюмень)
@@ -223,6 +227,8 @@ http://195.91.237.50:8000/detskoe128
 http://195.91.237.50:8000/music128
 #EXTINF:-1 group-title="Радио",Супердискотека 90-х
 https://radiorecord.hostingradio.ru/sd9096.aacp
+#EXTINF:-1 group-title="Радио",Томский Благовест (Томск)
+http://176.65.38.3:8000/;
 #EXTINF:-1 group-title="Радио",Украинская Песня (Украина)
 http://listen6.myradio24.com:9000/50904
 #EXTINF:-1 group-title="Радио",ФМ-на Дону (Ростов-на-Дону)
