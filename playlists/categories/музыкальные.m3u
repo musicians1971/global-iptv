@@ -33,8 +33,6 @@ https://rpn3.bozztv.com/dvrfl07/ushba66/index.m3u8
 https://rpn3.bozztv.com/dvrfl07/ushba-RogerWaters/index.m3u8
 #EXTINF:-1 group-title="Музыкальные",Музыка Live
 https://stream8.cinerama.uz/1238/index.m3u8
-#EXTINF:-1 group-title="Музыкальные",Новое Радио
-http://hls-video01.cdnvideo.ru/video01/video01_480.sdp/playlist.m3u8
 #EXTINF:-1 group-title="Музыкальные",Сигма | ЯНАО
 https://lifecam.sigma-ktv.ru/ctv/index.m3u8
 #EXTINF:-1 group-title="Музыкальные",Сигма КТВ| ЯНАО
@@ -189,8 +187,6 @@ https://hls.vantagetv.ee/vdance_stream/index.m3u8
 https://hls.vantagetv.co.uk/vmusicuk_stream/index.m3u8
 #EXTINF:-1 group-title="Музыкальные",Vantage Rock
 https://hls.vantagetv.ee/vrock_stream/index.m3u8
-#EXTINF:-1 group-title="Музыкальные",VB_EDH90sandDH90s
-https://kinowalk.hopto.org/vb_edh90sanddh90s_live
 #EXTINF:-1 group-title="Музыкальные",VB_GH_and_RandB
 https://kinowalk.hopto.org/gh_and_randb_live
 #EXTINF:-1 group-title="Музыкальные",VBRusDancePops80-90

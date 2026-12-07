@@ -29,8 +29,6 @@ http://212.26.132.129:8000/ArmyFM
 http://radio.mediacdn.ru/ashkadar.mp3
 #EXTINF:-1 group-title="Радио",Балтик Плюс (Калининград)
 http://bp.koenig.ru:8000/Baltic_Plus_mp3_128.mp3
-#EXTINF:-1 group-title="Радио",Бизнес
-http://bfm.hostingradio.ru:8004/fm
 #EXTINF:-1 group-title="Радио",Благовестие (Воронеж)
 http://live.borneo.ru:8888/bv128
 #EXTINF:-1 group-title="Радио",Борнео (Воронеж)
@@ -81,16 +79,14 @@ http://online.intervolna.ru:8001/radio192
 http://iskatel.hostingradio.ru:8015/iskatel-128.mp3
 #EXTINF:-1 group-title="Радио",Кавказ-Хит (Черкесск)
 http://kavkazhit.hostingradio.ru:8017/kavkazhit96.mp3
-#EXTINF:-1 group-title="Радио",Калина Красная
-http://icecast-studio21.cdnvideo.ru/KalynaK_1a
+#EXTINF:-1 group-title="Радио",Калина Красная (2)
+http://78.140.197.238:9877/msk_KalynaK_1a
 #EXTINF:-1 group-title="Радио",Квант (Кемерово)
 http://radio.rikt.ru:8000/trk-kvant
 #EXTINF:-1 group-title="Радио",Кекс
 http://listen6.myradio24.com:9000/5390
 #EXTINF:-1 group-title="Радио",Книга
 http://bookradio.hostingradio.ru:8069/fm
-#EXTINF:-1 group-title="Радио",Коммерсант
-http://kommersant77.hostingradio.ru:8016/kommersant128.mp3
 #EXTINF:-1 group-title="Радио",Компот
 http://s4.radioheart.ru:8023/nonstop
 #EXTINF:-1 group-title="Радио",Комсомольская Правда
@@ -163,12 +159,12 @@ http://icecast-radioclassica.cdnvideo.ru/radioclassica
 http://radio-spb.rusk.ru:8000/stream
 #EXTINF:-1 group-title="Радио",Приморская волна (Артем)
 http://inhold.org:8000/primvolna-artem
-#EXTINF:-1 group-title="Радио",Радио Москвы
-http://icecast.vgtrk.cdnvideo.ru/moscowtalk128
 #EXTINF:-1 group-title="Радио",Радонеж
 https://icecast-radonezh.cdnvideo.ru/rad128
 #EXTINF:-1 group-title="Радио",Рация (Беларусь)
 http://air.racyja.com:8000/racja320
+#EXTINF:-1 group-title="Радио",РБК
+http://reg.fmplay.ru:8000/rbc-48.aac
 #EXTINF:-1 group-title="Радио",Ребячья республика (Тюмень)
 http://live.radio7.su:9000/deti256
 #EXTINF:-1 group-title="Радио",Рекорд
@@ -215,6 +211,8 @@ http://online.radioc.ru:8000/radioc
 http://stream.radiosibir.ru:8090/HQ
 #EXTINF:-1 group-title="Радио",Сибирь (Томск)
 http://185.108.196.182:8090/HQ
+#EXTINF:-1 group-title="Радио",Скиф (Беларусь)
+http://178.172.150.248:2530/;
 #EXTINF:-1 group-title="Радио",Спутник (Волгоград)
 http://online.volgogradfm.ru:8000/sputnik_mp3
 #EXTINF:-1 group-title="Радио",Спутник (Уфа)
@@ -265,8 +263,6 @@ https://stream-msk-17.ott.tricolor.tv/dtv/id955_MSKSG-PVR-1--radio_na_7_kholmakh
 http://nashe3.hostingradio.ru/best-128.mp3
 #EXTINF:-1 group-title="Радио",Best of 90s
 http://listen1.myradio24.com:9000/5967
-#EXTINF:-1 group-title="Радио",Capital
-http://icecast.vgtrk.cdnvideo.ru/moscowfmen128
 #EXTINF:-1 group-title="Радио",Comedy
 http://23.105.238.4/gpm-comedyradio495.aacp
 #EXTINF:-1 group-title="Радио",DFM
