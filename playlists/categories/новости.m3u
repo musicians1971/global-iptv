@@ -3,20 +3,6 @@
 https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus24.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="PerviyInformationniy.by" tvg-country="BY" group-title="Новости",Первый информационный
 https://ngtrk.dc.beltelecom.by/ngtrk/smil:informacionnyy.smil/playlist.m3u8
-#EXTINF:-1 group-title="Новости",CGTN Русский
-https://english-livetx.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802_hd.m3u8
-#EXTINF:-1 group-title="Новости",Магнат
-https://s1.tv-nano.com/Magnat/index.m3u8
-#EXTINF:-1 tvg-id="moskva-24" group-title="Новости",Москва 24 М24
-https://stream.smotrim.ru/hls/moscow_24/playlist_3.m3u8
-#EXTINF:-1 group-title="Новости",Эхо
-https://live-echotv.cdnvideo.ru/echotv/echotv.sdp/playlist.m3u8
-#EXTINF:-1 group-title="Новости",CNN
-https://stream8.cinerama.uz/1259/index.m3u8
-#EXTINF:-1 group-title="Новости",NHK World
-https://stream8.cinerama.uz/1449/index.m3u8
-#EXTINF:-1 group-title="Новости",RT News
-http://rt-glb.rttv.com/dvr/rtnews/playlist.m3u8
 #EXTINF:-1 tvg-id="360News.ru" tvg-country="RU" group-title="Новости",360° Новости
 https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8
 #EXTINF:-1 tvg-id="Astrahan24.ru" tvg-country="RU" group-title="Новости",Астрахань 24

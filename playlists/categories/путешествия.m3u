@@ -1,16 +1,4 @@
 #EXTM3U
-#EXTINF:-1 group-title="Путешествия",Моя планета
-https://stream8.cinerama.uz/1247/index.m3u8
-#EXTINF:-1 group-title="Путешествия",Неизвестная Планета
-http://stitch.teletarget.ru/api/v1/hls/vintera/neplaneta/index.m3u8
-#EXTINF:-1 group-title="Путешествия",Полет
-http://stitch.teletarget.ru/vintera/flighttv/index.m3u8
-#EXTINF:-1 group-title="Путешествия",Точка.РФ
-https://stream8.cinerama.uz/1222/index.m3u8
-#EXTINF:-1 group-title="Путешествия",Dunyo bo'ylab
-https://stream8.cinerama.uz/1006/index.m3u8
-#EXTINF:-1 group-title="Путешествия",Terra Incognita
-https://stitch.teletarget.ru/vintera/terra/index.m3u8
 #EXTINF:-1 tvg-id="Vkus.ru" tvg-country="RU" group-title="Путешествия",Вкус
 http://178.134.1.158:8081/vkus/index.m3u8
 #EXTINF:-1 tvg-id="GlazamiTurista.ru" tvg-country="RU" group-title="Путешествия",Глазами Туриста

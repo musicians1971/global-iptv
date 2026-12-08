@@ -19,5 +19,7 @@ https://ngtrk.dc.beltelecom.by/ngtrk/smil:informacionnyy.smil/playlist.m3u8
 http://hz1.teleport.cc/HLS/SD.m3u8
 #EXTINF:-1 tvg-id="FirstMusicChannelRussia.by" tvg-country="BY" group-title="Музыка",Первый Музыкальный Канал Россия
 http://rtmp.one.by:2200
+#EXTINF:-1 tvg-id="RadioMir.by" tvg-country="BY" group-title="Общие",Радио Мир
+https://stream1.dc.beltelecom.by/radiomir/studio.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="STV.by" tvg-country="BY" group-title="Общие",СТБ
 https://ctv.dc.beltelecom.by/ctv/ctv.stream/playlist.m3u8

@@ -1,6 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="TSV.md" tvg-country="MD" group-title="Общие",ТСВ
-https://tsv.md/stream/hls/tsv-online/index.m3u8
 #EXTINF:-1 tvg-id="HitFM.md" tvg-country="MD" group-title="Музыка",Hit FM
 https://hitfm.nfthost.net/hls/hitfm/live_all/playlist.m3u8
 #EXTINF:-1 tvg-id="Moldova1.md" tvg-country="MD" group-title="Общие",Moldova 1
