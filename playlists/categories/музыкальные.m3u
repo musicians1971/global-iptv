@@ -119,6 +119,8 @@ http://live-3.otcnet.ru/Mezzo/index.m3u8
 https://rpn3.bozztv.com/dvrfl07/ushba-midnightlustmusic/index.m3u8
 #EXTINF:-1 group-title="Музыкальные",Mix
 https://strm.mixlive.eu/mixfm/index.m3u8
+#EXTINF:-1 group-title="Музыкальные",MP4 Collection
+https://kinowalk.hopto.org/mp4_collection_live
 #EXTINF:-1 group-title="Музыкальные",Music DJ
 http://217.79.184.52/Nostalgia/index.m3u8
 #EXTINF:-1 group-title="Музыкальные",NEZABUDKA
@@ -169,8 +171,6 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=4591
 https://stream.ads.ottera.tv/cl/240211cn4j7g65sur7fq378vpg/1920x1080_5711200_3_f.m3u8
 #EXTINF:-1 group-title="Музыкальные",Super Six
 https://5db313b643fd8.streamlock.net:443/SUPERSIXLombardia/SUPERSIXLombardia/playlist.m3u8
-#EXTINF:-1 group-title="Музыкальные",TechnoDanceMusic
-https://kinowalk.hopto.org/technodancemusic_live
 #EXTINF:-1 group-title="Музыкальные",That's 90s 00s
 http://amg01076-amg01076c19-rakuten-gb-8653.playouts.now.amagi.tv/playlist/amg01076-lightning-now90s00s-rakutengb/playlist.m3u8
 #EXTINF:-1 group-title="Музыкальные",TMF RUS
@@ -189,12 +189,8 @@ https://hls.vantagetv.ee/vdance_stream/index.m3u8
 https://hls.vantagetv.co.uk/vmusicuk_stream/index.m3u8
 #EXTINF:-1 group-title="Музыкальные",Vantage Rock
 https://hls.vantagetv.ee/vrock_stream/index.m3u8
-#EXTINF:-1 group-title="Музыкальные",VB_EDH90sandDH90s
-https://kinowalk.hopto.org/vb_edh90sanddh90s_live
 #EXTINF:-1 group-title="Музыкальные",VB_GH_and_RandB
 https://kinowalk.hopto.org/gh_and_randb_live
-#EXTINF:-1 group-title="Музыкальные",VBRusDancePops80-90
-https://kinowalk.hopto.org/vbrusdancepops80_live
 #EXTINF:-1 group-title="Музыкальные",Vevo Reggaeton & TrapHD
 https://amagicloud-medialive-common016.s3.amazonaws.com/vevo_reggaeton-localnow/playlist.m3u8
 #EXTINF:-1 group-title="Музыкальные",VIVA

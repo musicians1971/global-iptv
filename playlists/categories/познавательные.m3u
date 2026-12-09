@@ -37,8 +37,6 @@ https://serv25.vintera.tv/1pnk/prnk/playlist.m3u8
 http://193.169.178.29:8081/podsekaiTV/chanelHD/playlist.m3u8
 #EXTINF:-1 group-title="Познавательные",Animal Planet
 https://stream8.cinerama.uz/1043/index.m3u8
-#EXTINF:-1 tvg-id="discovery-channel" group-title="Познавательные",Discovery
-https://bl.rutube.ru/livestream/6422d62f7e1f87bc3aec45b462cd89ea/index.m3u8?s=1QygSKYUXNaXlUrcDpgAsQ&e=2096673974&scheme=https
 #EXTINF:-1 group-title="Познавательные",Joy Cook
 https://stitch.teletarget.ru/peerstv/joycook/index.m3u8
 #EXTINF:-1 group-title="Познавательные",Kulinar
