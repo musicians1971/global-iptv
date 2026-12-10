@@ -1,52 +1,30 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="SilkWayCinema.kz@SD" tvg-country="KZ" group-title="Кино",Silk Way Cinema
 https://stream.qazcdn.net/ex6r514/silkwaycinema/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNAAmoral.ru" tvg-country="RU" group-title="Кино",ANTENNA Аморал
-https://live.antenna-tv.com/amoral/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNAMartialArts.ru" tvg-country="RU" group-title="Кино",ANTENNA Боевые искусства
 https://live.antenna-tv.com/boevye-iskusstva/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNAWesterns.ru" tvg-country="RU" group-title="Кино",ANTENNA Вестерны
 https://live.antenna-tv.com/vesterny/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNAWar.ru" tvg-country="RU" group-title="Кино",ANTENNA Военные
-https://live.antenna-tv.com/voennye/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNADetective.ru" tvg-country="RU" group-title="Кино",ANTENNA Детективы
 https://live.antenna-tv.com/detektivy/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNAHistoryMovies.ru" tvg-country="RU" group-title="Кино",ANTENNA История
-https://live.antenna-tv.com/istoriya/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNA2000sMovies.ru" tvg-country="RU" group-title="Кино",ANTENNA Кино 2000-х
 https://live.antenna-tv.com/2000s/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNAChinaHongKong.ru" tvg-country="RU" group-title="Кино",ANTENNA Китай и Гонконг
-https://live.antenna-tv.com/kitay/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNAKoreanCinema.ru" tvg-country="RU" group-title="Кино",ANTENNA Корейское кино
-https://live.antenna-tv.com/koreyskoe/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNACrime.ru" tvg-country="RU" group-title="Кино",ANTENNA Криминал
-https://live.antenna-tv.com/kriminal-film/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNAMafiaGangsters.ru" tvg-country="RU" group-title="Кино",ANTENNA Мафия и гангстеры
-https://live.antenna-tv.com/mafiya/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNAMonstersZombies.ru" tvg-country="RU" group-title="Кино",ANTENNA Монстры и зомби
 https://live.antenna-tv.com/monstry/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNAGermanCinema.ru" tvg-country="RU" group-title="Кино",ANTENNA Немецкое кино
 https://live.antenna-tv.com/nemeckoe/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNANewReleases.ru" tvg-country="RU" group-title="Кино",ANTENNA Новинки
 https://live.antenna-tv.com/novinki/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNAAdventure.ru" tvg-country="RU" group-title="Кино",ANTENNA Приключения
-https://live.antenna-tv.com/priklyucheniya/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNAHorror.ru" tvg-country="RU" group-title="Кино",ANTENNA Ужасы
-https://live.antenna-tv.com/uzhasy/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNADisasterMovies.ru" tvg-country="RU" group-title="Кино",ANTENNA Фильмы-катастрофы
-https://live.antenna-tv.com/katastrofy/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNAFantasy.ru" tvg-country="RU" group-title="Кино",ANTENNA Фэнтези
 https://live.antenna-tv.com/fentezi/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNAEpicsLegends.ru" tvg-country="RU" group-title="Кино",ANTENNA Эпосы и легенды
-https://live.antenna-tv.com/epos/index.m3u8
 #EXTINF:-1 tvg-id="vijuTV1000russkoe.ru" tvg-country="RU" group-title="Кино",viju TV1000 русское
-https://stream8.cinerama.uz/1058/tracks-v1a1/mono.m3u8
+http://185.121.1.163:8083/TV1000RusskoeKino/index.m3u8
 #EXTINF:-1 tvg-id="Domkino.ru" tvg-country="RU" group-title="Кино",Дом кино
-https://stream8.cinerama.uz/1054/tracks-v1a1/mono.m3u8
+http://185.121.1.163:8083/DomKino/index.m3u8
 #EXTINF:-1 tvg-id="Dorama.ru" tvg-country="RU" group-title="Кино",Дорама
-https://stream8.cinerama.uz/1273/tracks-v1a1/mono.m3u8
+https://fs.uplink.kz/dorama/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="IndiyskoyeKino.ru" tvg-country="RU" group-title="Кино",Индийское кино
-https://stream8.cinerama.uz/1060/tracks-v1a1/mono.m3u8
+http://188.113.190.12/329/index.m3u8
 #EXTINF:-1 tvg-id="Kineko.ru" tvg-country="RU" group-title="Кино",Кинеко
 http://185.121.1.163:8083/Kineko/index.m3u8
 #EXTINF:-1 tvg-id="Kino1.ru" tvg-country="RU" group-title="Кино",Кино 1
@@ -78,17 +56,27 @@ http://185.121.1.163:8083/Mosfilm/index.m3u8
 #EXTINF:-1 tvg-id="Muzhskoekino.ru" tvg-country="RU" group-title="Кино",Мужское кино
 http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
 #EXTINF:-1 tvg-id="NasheNovoeKino.ru" tvg-country="RU" group-title="Кино",Наше новое кино
-https://stream8.cinerama.uz/1051/tracks-v1a1/mono.m3u8
+http://185.121.1.163:8083/NasheNovoeKino/index.m3u8
 #EXTINF:-1 tvg-id="RodnoeKino.ru" tvg-country="RU" group-title="Кино",Родное Кино
 https://stream8.cinerama.uz/1052/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Russkiyroman.ru" tvg-country="RU" group-title="Кино",Русский роман
 https://vod.tuva.ru/rusroman/index.m3u8
 #EXTINF:-1 tvg-id="CityEdenKinoAsia.ru@HD" tvg-country="RU" group-title="Кино",Сити Эдем КиноАзия
 https://cityeden.catcast.tv/content/34393/index.m3u8
+#EXTINF:-1 tvg-id="CityEdenKinoArt.ru@HD" tvg-country="RU" group-title="Кино",Сити Эдем КиноАрт
+https://cityeden.catcast.tv/content/38398/index.m3u8
+#EXTINF:-1 tvg-id="CityEdenKinoDetektiv.ru@HD" tvg-country="RU" group-title="Кино",Сити Эдем КиноДетектив
+https://cityeden.catcast.tv/content/41327/index.m3u8
+#EXTINF:-1 tvg-id="CityEdenKinoDrama.ru@HD" tvg-country="RU" group-title="Кино",Сити Эдем КиноДрама
+https://cityeden.catcast.tv/content/45269/index.m3u8
 #EXTINF:-1 tvg-id="CityEdenKinoKlassika.ru@HD" tvg-country="RU" group-title="Кино",Сити Эдем КиноКлассика
 https://cityeden.catcast.tv/content/34185/index.m3u8
+#EXTINF:-1 tvg-id="CityEdenKinoKomediya.ru@HD" tvg-country="RU" group-title="Кино",Сити Эдем КиноКомедия
+https://cityeden.catcast.tv/content/41331/index.m3u8
 #EXTINF:-1 tvg-id="CityEdenKinoMistika.ru@HD" tvg-country="RU" group-title="Кино",Сити Эдем КиноМистика
 https://cityeden.catcast.tv/content/40783/index.m3u8
+#EXTINF:-1 tvg-id="CityEdenKinoFantastika.ru@HD" tvg-country="RU" group-title="Кино",Сити Эдем КиноФантастика
+https://cityeden.catcast.tv/content/45268/index.m3u8
 #EXTINF:-1 tvg-id="CityEdenKinoAction.ru@HD" tvg-country="RU" group-title="Кино",Сити Эдем КиноЭкшен
 https://cityeden.catcast.tv/content/41333/index.m3u8
 #EXTINF:-1 tvg-id="Smotrim100Gorkogo.ru" tvg-country="RU" group-title="Кино",Смотрим 100% Горького
@@ -115,8 +103,6 @@ http://185.121.1.163:8083/TV1000/index.m3u8
 https://stream8.cinerama.uz/1225/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="FilmUADrama.ua" tvg-country="UA" group-title="Кино",FilmUADrama
 https://dash2.antik.sk/live/test_film_drama_atktv/playlist.m3u8
-#EXTINF:-1 tvg-id="NovosilkyTV.ua" tvg-country="UA" group-title="Кино",Novosilky TV
-https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8
 #EXTINF:-1 tvg-id="ViasatKino.ua" tvg-country="UA" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Кино",Viasat Kino
 http://138.201.201.47/playlist.php?id=viasat_kino
 #EXTINF:-1 tvg-id="ViasatKinoAction.ua" tvg-country="UA" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Кино",Viasat Kino Action

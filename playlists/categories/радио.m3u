@@ -105,6 +105,8 @@ http://live.kunelradio.ru:8000/128.mp3
 http://av.bimradio.ru:8066/kurai_mp3
 #EXTINF:-1 group-title="Радио",Легенды (Беларусь)
 http://live.legendy.by:8000/legendyfm
+#EXTINF:-1 group-title="Радио",Леопард
+http://radio-server.imfurry.ru:8000/iceleo192
 #EXTINF:-1 group-title="Радио",Лянтор (Ханты-Мансийск)
 http://a2.radioheart.ru:8015/admin
 #EXTINF:-1 group-title="Радио",Максимум
@@ -243,8 +245,6 @@ https://centrfm.dc.beltelecom.by/centrfm/livestream/playlist.m3u8
 http://radio.4duk.ru/4duk256.mp3
 #EXTINF:-1 group-title="Радио",Шансон
 https://chanson.hostingradio.ru:8041/chanson256.mp3
-#EXTINF:-1 group-title="Радио",Шок (Санкт-Петербург)
-http://spb.radioshock.ru:80/radioshock
 #EXTINF:-1 group-title="Радио",Шоколад
 http://choco.hostingradio.ru:10010/fm
 #EXTINF:-1 group-title="Радио",Шория (Таштагол)

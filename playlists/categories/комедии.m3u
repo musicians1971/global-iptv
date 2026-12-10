@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="ANTENNAComedy.ru" tvg-country="RU" group-title="Комедии",ANTENNA Комедии
 https://live.antenna-tv.com/komedii/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNAHorrorComedy.ru" tvg-country="RU" group-title="Комедии",ANTENNA Комедии ужасов
-https://live.antenna-tv.com/komedii-uzhasov/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNAActionComedy.ru" tvg-country="RU" group-title="Комедии",ANTENNA Комедийные боевики
 https://live.antenna-tv.com/komedii-boeviki/index.m3u8
 #EXTINF:-1 tvg-id="KVNTV.ru" tvg-country="RU" group-title="Комедии",КВН ТВ

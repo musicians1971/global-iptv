@@ -1,49 +1,29 @@
 #EXTM3U
 #EXTINF:-1 group-title="Познавательные",Univer Универ
 http://cdn.universmotri.ru/live/smil:mbr.smil/playlist.m3u8
-#EXTINF:-1 group-title="Познавательные",ZooПарк Зоопарк
-https://stream8.cinerama.uz/1417/index.m3u8
+#EXTINF:-1 group-title="Познавательные",Авто 24
+https://flussonic.mkpnet.ru/tv-a5fa84789fc4add5/video.m3u8
 #EXTINF:-1 group-title="Познавательные",Аква
 http://stitch.teletarget.ru/vintera/aquatv/index.m3u8
-#EXTINF:-1 group-title="Познавательные",В мире животных
-https://stream8.cinerama.uz/1404/index.m3u8
-#EXTINF:-1 group-title="Познавательные",Вопросы и ответы
-https://stream8.cinerama.uz/1429/index.m3u8
-#EXTINF:-1 group-title="Познавательные",Дикая охота
-https://stream8.cinerama.uz/1412/index.m3u8
-#EXTINF:-1 group-title="Познавательные",Живая природа
-https://stream8.cinerama.uz/1411/index.m3u8
-#EXTINF:-1 group-title="Познавательные",Живи активно
-https://stream8.cinerama.uz/1405/index.m3u8
-#EXTINF:-1 group-title="Познавательные",Живи!
-https://stream8.cinerama.uz/1419/index.m3u8
 #EXTINF:-1 group-title="Познавательные",Загородный
-https://stream8.cinerama.uz/1044/index.m3u8
-#EXTINF:-1 group-title="Познавательные",Здоровое
-https://stream8.cinerama.uz/1428/index.m3u8
+https://bl.rutube.ru/livestream/406973c72e9d0449feef05ef7811ad01/index.m3u8?s=nNi6Vi3LAzZ-WDqSK3z29g&e=2096890201&scheme=https
 #EXTINF:-1 group-title="Познавательные",Конгресс
 http://live-3.otcnet.ru/congresstv/index.m3u8
 #EXTINF:-1 group-title="Познавательные",Неизвестная Планета
 http://stitch.teletarget.ru/api/v1/hls/vintera/neplaneta/index.m3u8
 #EXTINF:-1 group-title="Познавательные",Охотник и рыболов Int.
 https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=QzqPo5cuxaeOJDvPy-nBvg&e=2070623488&scheme=https
-#EXTINF:-1 group-title="Познавательные",Первый космический
-https://stream8.cinerama.uz/1415/index.m3u8
 #EXTINF:-1 group-title="Познавательные",Полет
 http://stitch.teletarget.ru/vintera/flighttv/index.m3u8
 #EXTINF:-1 group-title="Познавательные",ПРНК
 https://serv25.vintera.tv/1pnk/prnk/playlist.m3u8
 #EXTINF:-1 group-title="Познавательные",555 Hunt Fishing TV
 http://193.169.178.29:8081/podsekaiTV/chanelHD/playlist.m3u8
-#EXTINF:-1 group-title="Познавательные",Animal Planet
-https://stream8.cinerama.uz/1043/index.m3u8
+#EXTINF:-1 tvg-id="discovery-channel" group-title="Познавательные",Discovery
+https://bl.rutube.ru/livestream/6422d62f7e1f87bc3aec45b462cd89ea/index.m3u8?s=1QygSKYUXNaXlUrcDpgAsQ&e=2096673974&scheme=https
 #EXTINF:-1 group-title="Познавательные",Joy Cook
 https://stitch.teletarget.ru/peerstv/joycook/index.m3u8
 #EXTINF:-1 group-title="Познавательные",Kulinar
 https://api.alpaca.t62a.com/hls/9110/index.m3u8
-#EXTINF:-1 group-title="Познавательные",National Geographic
-https://stream8.cinerama.uz/1041/index.m3u8
-#EXTINF:-1 group-title="Познавательные",National Geographic Wild
-https://stream8.cinerama.uz/1042/index.m3u8
 #EXTINF:-1 group-title="Познавательные",Terra Incognita
 https://stitch.teletarget.ru/vintera/terra/index.m3u8
