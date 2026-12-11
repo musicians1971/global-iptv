@@ -1,12 +1,12 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="ANTENNAHollywoodClassics.ru" tvg-country="RU" group-title="Классика",ANTENNA Голливудская классика
+https://live.antenna-tv.com/gollivud-klassika/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNA70sMovies.ru" tvg-country="RU" group-title="Классика",ANTENNA Кино 70-х
 https://live.antenna-tv.com/70s/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNA80sMovies.ru" tvg-country="RU" group-title="Классика",ANTENNA Кино 80-х
 https://live.antenna-tv.com/80s/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNANoir.ru" tvg-country="RU" group-title="Классика",ANTENNA Нуар
 https://live.antenna-tv.com/noir/index.m3u8
-#EXTINF:-1 tvg-id="Retro.ru" tvg-country="RU" group-title="Классика",Ретро
-https://stream8.cinerama.uz/1047/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Smotrim100Klassika.ru" tvg-country="RU" group-title="Кино",Смотрим 100% Классика
 https://stream.smotrim.ru/hls2/fasttv03/playlist_3.m3u8
 #EXTINF:-1 tvg-id="PatefonaTV.il" tvg-country="IL" group-title="Классика",Patefona TV

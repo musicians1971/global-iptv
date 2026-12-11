@@ -33,6 +33,8 @@ https://rpn3.bozztv.com/dvrfl07/ushba66/index.m3u8
 https://rpn3.bozztv.com/dvrfl07/ushba-RogerWaters/index.m3u8
 #EXTINF:-1 group-title="Музыкальные",Музыка Live
 https://stream8.cinerama.uz/1238/index.m3u8
+#EXTINF:-1 group-title="Музыкальные",Музыка Первого
+https://stream8.cinerama.uz/1201/index.m3u8
 #EXTINF:-1 group-title="Музыкальные",Новое Радио
 http://hls-video01.cdnvideo.ru/video01/video01_480.sdp/playlist.m3u8
 #EXTINF:-1 group-title="Музыкальные",Сигма | ЯНАО
@@ -119,6 +121,8 @@ http://live-3.otcnet.ru/Mezzo/index.m3u8
 https://rpn3.bozztv.com/dvrfl07/ushba-midnightlustmusic/index.m3u8
 #EXTINF:-1 group-title="Музыкальные",Mix
 https://strm.mixlive.eu/mixfm/index.m3u8
+#EXTINF:-1 group-title="Музыкальные",MP4 Collection
+https://kinowalk.hopto.org/mp4_collection_live
 #EXTINF:-1 group-title="Музыкальные",Music DJ
 http://217.79.184.52/Nostalgia/index.m3u8
 #EXTINF:-1 group-title="Музыкальные",NEZABUDKA

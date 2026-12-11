@@ -1,6 +1,8 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="ANTENNAAnime.ru" tvg-country="RU" group-title="Мультфильмы",ANTENNA Аниме
 https://live.antenna-tv.com/anime/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNACartoons.ru" tvg-country="RU" group-title="Мультфильмы",ANTENNA Мультфильмы
+https://live.antenna-tv.com/multfilmy/index.m3u8
 #EXTINF:-1 tvg-id="Solnce.ru" tvg-country="RU" group-title="Мультфильмы",Солнце
 http://217.114.191.150/Solnce/index.m3u8
 #EXTINF:-1 tvg-id="Tooku.ru" tvg-country="RU" group-title="Мультфильмы",Тооку
