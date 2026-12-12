@@ -3,36 +3,20 @@
 https://stream.qazcdn.net/ex6r514/silkwaycinema/index.m3u8
 #EXTINF:-1 tvg-id="4Y.lv" tvg-country="LV" group-title="Кино",4Y
 https://allinonereborn2.online/xc/index.php?id=293545
-#EXTINF:-1 tvg-id="ANTENNAAmoral.ru" tvg-country="RU" group-title="Кино",ANTENNA Аморал
-https://live.antenna-tv.com/amoral/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNAMartialArts.ru" tvg-country="RU" group-title="Кино",ANTENNA Боевые искусства
-https://live.antenna-tv.com/boevye-iskusstva/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNAWesterns.ru" tvg-country="RU" group-title="Кино",ANTENNA Вестерны
 https://live.antenna-tv.com/vesterny/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNAWar.ru" tvg-country="RU" group-title="Кино",ANTENNA Военные
 https://live.antenna-tv.com/voennye/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNADetective.ru" tvg-country="RU" group-title="Кино",ANTENNA Детективы
 https://live.antenna-tv.com/detektivy/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNAHistoryMovies.ru" tvg-country="RU" group-title="Кино",ANTENNA История
-https://live.antenna-tv.com/istoriya/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNA2000sMovies.ru" tvg-country="RU" group-title="Кино",ANTENNA Кино 2000-х
 https://live.antenna-tv.com/2000s/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNAChinaHongKong.ru" tvg-country="RU" group-title="Кино",ANTENNA Китай и Гонконг
-https://live.antenna-tv.com/kitay/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNAKoreanCinema.ru" tvg-country="RU" group-title="Кино",ANTENNA Корейское кино
 https://live.antenna-tv.com/koreyskoe/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNACrime.ru" tvg-country="RU" group-title="Кино",ANTENNA Криминал
 https://live.antenna-tv.com/kriminal-film/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNAMafiaGangsters.ru" tvg-country="RU" group-title="Кино",ANTENNA Мафия и гангстеры
 https://live.antenna-tv.com/mafiya/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNAMonstersZombies.ru" tvg-country="RU" group-title="Кино",ANTENNA Монстры и зомби
-https://live.antenna-tv.com/monstry/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNAGermanCinema.ru" tvg-country="RU" group-title="Кино",ANTENNA Немецкое кино
-https://live.antenna-tv.com/nemeckoe/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNANewReleases.ru" tvg-country="RU" group-title="Кино",ANTENNA Новинки
-https://live.antenna-tv.com/novinki/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNAAdventure.ru" tvg-country="RU" group-title="Кино",ANTENNA Приключения
-https://live.antenna-tv.com/priklyucheniya/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNAHorror.ru" tvg-country="RU" group-title="Кино",ANTENNA Ужасы
 https://live.antenna-tv.com/uzhasy/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNADisasterMovies.ru" tvg-country="RU" group-title="Кино",ANTENNA Фильмы-катастрофы
@@ -73,6 +57,8 @@ http://185.121.1.163:8083/Kinouzhas/index.m3u8
 http://185.121.1.163:8083/Mosfilm/index.m3u8
 #EXTINF:-1 tvg-id="Muzhskoekino.ru" tvg-country="RU" group-title="Кино",Мужское кино
 http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
+#EXTINF:-1 tvg-id="Muzhskoy.ru" tvg-country="RU" group-title="Кино",Мужской
+https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8
 #EXTINF:-1 tvg-id="NasheNovoeKino.ru" tvg-country="RU" group-title="Кино",Наше новое кино
 http://185.121.1.163:8083/NasheNovoeKino/index.m3u8
 #EXTINF:-1 tvg-id="Russkiyroman.ru" tvg-country="RU" group-title="Кино",Русский роман
