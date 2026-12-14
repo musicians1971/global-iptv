@@ -1,6 +1,6 @@
 #EXTM3U
-#EXTINF:-1 group-title="Музыкальные",RU.TV РУ.ТВ (2)
-https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?s=v8lOoLHUTwykP10TLRNiyg&e=2091485617&scheme=https
+#EXTINF:-1 group-title="Музыкальные",RU.TV РУ.ТВ
+https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA
 #EXTINF:-1 group-title="Музыкальные",Vostok Восток
 http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8
 #EXTINF:-1 group-title="Музыкальные",Курай
@@ -31,18 +31,12 @@ https://rpn3.bozztv.com/dvrfl07/ushba-m3/index.m3u8
 https://rpn3.bozztv.com/dvrfl07/ushba66/index.m3u8
 #EXTINF:-1 group-title="Музыкальные",Музыка 9
 https://rpn3.bozztv.com/dvrfl07/ushba-RogerWaters/index.m3u8
-#EXTINF:-1 group-title="Музыкальные",Музыка Live
-https://stream8.cinerama.uz/1238/index.m3u8
-#EXTINF:-1 group-title="Музыкальные",Музыка Первого
-https://stream8.cinerama.uz/1201/index.m3u8
 #EXTINF:-1 group-title="Музыкальные",Новое Радио
 http://hls-video01.cdnvideo.ru/video01/video01_480.sdp/playlist.m3u8
 #EXTINF:-1 group-title="Музыкальные",Сигма | ЯНАО
 https://lifecam.sigma-ktv.ru/ctv/index.m3u8
 #EXTINF:-1 group-title="Музыкальные",Сигма КТВ| ЯНАО
 https://lifecam.sigma-ktv.ru/eshche/index.m3u8
-#EXTINF:-1 group-title="Музыкальные",Туган Тел
-https://stream8.cinerama.uz/1261/index.m3u8
 #EXTINF:-1 group-title="Музыкальные",3ABN Praise Him
 https://3abn.bozztv.com/3abn1/PraiseHim/smil:PraiseHim.smil/playlist.m3u8
 #EXTINF:-1 group-title="Музыкальные",51 Radio
@@ -57,8 +51,6 @@ http://edge11.vedge.infomaniak.com/livecast/ik:bblackafrica/chunklist.m3u8
 http://edge11.vedge.infomaniak.com/livecast/ik:bblackcaribbean/chunklist.m3u8
 #EXTINF:-1 group-title="Музыкальные",Bblack! Classic
 http://edge11.vedge.infomaniak.com/livecast/ik:bblackclassik/chunklist.m3u8
-#EXTINF:-1 group-title="Музыкальные",BIZ Music
-https://stream8.cinerama.uz/1212/index.m3u8
 #EXTINF:-1 group-title="Музыкальные",Blues Music
 https://rpn3.bozztv.com/dvrfl07/ushba0/index.m3u8
 #EXTINF:-1 group-title="Музыкальные",Bridge Deluxe
@@ -75,8 +67,6 @@ http://194.26.229.213/chdtv_ru_rock/index.m3u8
 https://a-cdn.klowdtv.com/live3/clubbingtv_720p/playlist.m3u8
 #EXTINF:-1 group-title="Музыкальные",Company
 https://company.fluid.stream/CompanyTV/smil:Company_ALL.smil/playlist_slita.m3u8
-#EXTINF:-1 group-title="Музыкальные",CZM Music
-https://kinowalk.hopto.org/czmmusic_live
 #EXTINF:-1 group-title="Музыкальные",Dance FM
 https://5eaccbab48461.streamlock.net:1936/dancefm_1/dancefm_1/playlist.m3u8
 #EXTINF:-1 group-title="Музыкальные",Dance TV Algorhythm
@@ -113,8 +103,6 @@ http://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b1628000.m3u8
 https://rpn3.bozztv.com/dvrfl07/ushba-mafia/index.m3u8
 #EXTINF:-1 group-title="Музыкальные",Magic
 https://bss1.neterra.tv/magictv/magictv.m3u8
-#EXTINF:-1 group-title="Музыкальные",Makon
-https://stream8.cinerama.uz/1497/index.m3u8
 #EXTINF:-1 group-title="Музыкальные",Mezzo
 http://live-3.otcnet.ru/Mezzo/index.m3u8
 #EXTINF:-1 group-title="Музыкальные",Midnight Lust Music
@@ -135,6 +123,8 @@ https://kinowalk.hopto.org/oldclip_live
 https://oxygenmusic.hu:2443/hls/oxygenmusic.m3u8
 #EXTINF:-1 group-title="Музыкальные",PMC Royale
 https://pmcrohls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="Музыкальные",Popworld
+https://janus.xpbroadcasting.com:8443/hls/popworld.m3u8
 #EXTINF:-1 group-title="Музыкальные",Power
 https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlists.m3u8
 #EXTINF:-1 group-title="Музыкальные",Power Dance
@@ -198,7 +188,7 @@ https://kinowalk.hopto.org/vbrusdancepops80_live
 #EXTINF:-1 group-title="Музыкальные",Vevo Reggaeton & TrapHD
 https://amagicloud-medialive-common016.s3.amazonaws.com/vevo_reggaeton-localnow/playlist.m3u8
 #EXTINF:-1 group-title="Музыкальные",VIVA
-https://bl.rutube.ru/livestream/f712ae5ff3db23ec09b3674133d44daa/index.m3u8?s=MeP9OJ5c-c4A5f73twBJ3g&e=2075372287&scheme=https
+https://bl.rutube.ru/livestream/f712ae5ff3db23ec09b3674133d44daa/index.m3u8?s=MeP9OJ5c-c4A5f73twBJ3g&e=2075372287
 #EXTINF:-1 group-title="Музыкальные",VoiceOver Radio
 https://tvservices.fullhd-streaming.com:3941/multi_web/play_720.m3u8
 #EXTINF:-1 group-title="Музыкальные",Wording Radio

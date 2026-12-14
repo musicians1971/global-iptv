@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 group-title="Кинозалы Kinowalk",VHS кино
+https://kinowalk.hopto.org/and7610_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk",АPRICUS
 https://kinowalk.hopto.org/apricus_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk",Видеокассета
@@ -9,10 +11,14 @@ https://kinowalk.hopto.org/vb-all-in-one_live
 https://kinowalk.hopto.org/maldrvsetv_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk",Кладовая Фильмов
 https://kinowalk.hopto.org/skladfilm_live
+#EXTINF:-1 group-title="Кинозалы Kinowalk",Комедии
+https://kinowalk.hopto.org/cmexye4ku_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk",МилаШ
 https://kinowalk.hopto.org/milah_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk",Мультфильмы VHS
 https://kinowalk.hopto.org/myvhs_live
+#EXTINF:-1 group-title="Кинозалы Kinowalk",Мы из 90-х
+https://kinowalk.hopto.org/miiz90x_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk",Назад в СССР
 https://kinowalk.hopto.org/backtotheussr_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk",Осторожно Модерн
@@ -29,8 +35,6 @@ https://kinowalk.hopto.org/filmscope_live
 https://kinowalk.hopto.org/id582512126_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk",Эквилибриум
 https://kinowalk.hopto.org/equilibrium_live
-#EXTINF:-1 group-title="Кинозалы Kinowalk",Эра VHS
-https://kinowalk.hopto.org/vhs90s_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk",1st_witch
 https://kinowalk.hopto.org/witch_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk",Aisman
@@ -49,18 +53,16 @@ https://kinowalk.hopto.org/cinematime_live
 https://kinowalk.hopto.org/kanaldisneyonline_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk",dj Zour
 https://kinowalk.hopto.org/zsmedia_live
-#EXTINF:-1 group-title="Кинозалы Kinowalk",FilmsSerialsEveryDay
-https://kinowalk.hopto.org/filmsserialseveryday_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk",FoxKids
 https://kinowalk.hopto.org/foxkids_remastered_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk",FRXNKL1N
 https://kinowalk.hopto.org/frxnkl1n_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk",grislytoe
 https://kinowalk.hopto.org/grislytoe_live
-#EXTINF:-1 group-title="Кинозалы Kinowalk",IGROComp
-https://kinowalk.hopto.org/igrocomp_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk",JTX
 https://kinowalk.hopto.org/jtxonline_live
+#EXTINF:-1 group-title="Кинозалы Kinowalk",Kinolampa
+https://kinowalk.hopto.org/kinolampa_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk",KinoMix 2
 https://kinowalk.hopto.org/dak3767_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk",Kinowalk
@@ -69,8 +71,6 @@ https://kinowalk.hopto.org/kinowalk_live
 https://kinowalk.hopto.org/kycman_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk",LampoTV
 https://kinowalk.hopto.org/lampotv_live
-#EXTINF:-1 group-title="Кинозалы Kinowalk",LifeZ
-https://kinowalk.hopto.org/zhekos_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk",MovieToper
 https://kinowalk.hopto.org/movietoper_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk",NeoVision
