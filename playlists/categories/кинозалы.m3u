@@ -19,8 +19,6 @@ https://stream.smotrim.ru/hls3/fasttv09/playlist_1.m3u8
 https://stream.smotrim.ru/hls3/fasttv06/playlist_1.m3u8
 #EXTINF:-1 group-title="Кинозалы",Retrovision Кинопанорама
 https://rpn3.bozztv.com/dvrfl07/ushba-rvisionkinopanorama/index.m3u8
-#EXTINF:-1 group-title="Кинозалы",Кинозалы 1
-https://rpn3.bozztv.com/dvrfl07/ushba82/index.m3u8
 #EXTINF:-1 group-title="Кинозалы",Кинозалы 10
 https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-p/index.m3u8
 #EXTINF:-1 group-title="Кинозалы",Кинозалы 11
@@ -45,17 +43,11 @@ https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-d/index.m3u8
 https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-e/index.m3u8
 #EXTINF:-1 group-title="Кинозалы",Кинозалы 8
 https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-g/index.m3u8
-#EXTINF:-1 group-title="Кинозалы",Кинозалы 9
-https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-i/index.m3u8
 #EXTINF:-1 group-title="Кинозалы",Мистер Бин
 https://rpn3.bozztv.com/dvrfl07/ushba45/index.m3u8
 #EXTINF:-1 group-title="Кинозалы",Шоу Бенни Хилла
 https://rpn3.bozztv.com/dvrfl07/ushba62/index.m3u8
-#EXTINF:-1 group-title="Кинозалы",Retrovision
-https://rpn3.bozztv.com/dvrfl07/ushba-rvision/index.m3u8
 #EXTINF:-1 group-title="Кинозалы",Retrovision Classic
 https://rpn3.bozztv.com/dvrfl07/ushba-rvisionclassic/index.m3u8
 #EXTINF:-1 group-title="Кинозалы",Retrovision Motor
 https://rpn3.bozztv.com/dvrfl07/ushba-rvisionmotor/index.m3u8
-#EXTINF:-1 group-title="Кинозалы",Retrovision Movies
-https://rpn3.bozztv.com/dvrfl07/ushba-rvisionmovies/index.m3u8

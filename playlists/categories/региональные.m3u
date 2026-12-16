@@ -73,16 +73,8 @@ http://rt-sth-stavr-htlive.cdn.ngenix.net/hls/CH_R01_ATV/variant.m3u8
 https://rt-ct-ivan-htlive.cdn.ngenix.net/hls/CH_R01_BARS/variant.m3u8
 #EXTINF:-1 group-title="Региональные",Башкортостан 24 | Башкортостан
 https://s45177.cdn.ngenix.net/hls/CH_R02_BASHKORTOSTAN24/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Беларусь 1 | Беларусь
-https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:belarus1/index.m3u8
-#EXTINF:-1 group-title="Региональные",Беларусь 2 | Беларусь
-https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:belarus2/index.m3u8
-#EXTINF:-1 group-title="Региональные",Беларусь 24 | Беларусь
-https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:belarus24/index.m3u8
-#EXTINF:-1 group-title="Региональные",Беларусь 3 | Беларусь
-https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:belarus3/index.m3u8
-#EXTINF:-1 group-title="Региональные",Беларусь 5 | Беларусь
-https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:belarus5/index.m3u8
+#EXTINF:-1 group-title="Региональные",Беларусь 4 | Беларусь
+http://46.56.85.151:8080/0.m3u8
 #EXTINF:-1 group-title="Региональные",Белгород 24 | Белгородская область
 https://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R02_BELGOROD24/variant.m3u8
 #EXTINF:-1 group-title="Региональные",Брянская Губерния | Брянск
@@ -243,12 +235,8 @@ https://rt-ct-tver-htlive.cdn.ngenix.net/hls/CH_R01_PANORAMATV/variant.m3u8
 https://hls-volgograd1vtv.cdnvideo.ru/volgograd1vtv/volgograd1vtv.sdp/playlist.m3u8
 #EXTINF:-1 group-title="Региональные",Первый городской | Киров
 http://rt-vlg-kirov-htlive.cdn.ngenix.net/hls/CH_R03_PERVYGORODSKOY/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Первый информационный | Беларусь
-https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:informacionnyy.smil/index.m3u8
 #EXTINF:-1 group-title="Региональные",Первый областной | Орловская область
 https://rt-ct-orl-htlive.cdn.ngenix.net/hls/CH_R01_PERVOBL/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Первый Псковский | Псковская область
-https://live-3.otcnet.ru/pskov/index.m3u8
 #EXTINF:-1 group-title="Региональные",Первый Ростовский | Ростов-на-Дону
 https://rost.mediacdn.ru/cdn/rostov1/index.m3u8
 #EXTINF:-1 group-title="Региональные",Первый Тульский | Тульская область
