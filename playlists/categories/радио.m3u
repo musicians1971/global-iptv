@@ -253,8 +253,6 @@ http://choco.hostingradio.ru:10010/fm
 http://193.254.227.55:8000/Radio-LineIn
 #EXTINF:-1 group-title="Радио",Эльдорадио (Санкт-Петербург)
 http://emgspb.hostingradio.ru/eldoradio128.mp3
-#EXTINF:-1 group-title="Радио",Эрмитаж (Санкт-Петербург)
-http://hermitage.hostingradio.ru/hermitage128.mp3
 #EXTINF:-1 group-title="Радио",Юлдаш (Уфа)
 http://radio.mediacdn.ru/uldash.mp3
 #EXTINF:-1 group-title="Радио",Юнитон (Новосибирск)
