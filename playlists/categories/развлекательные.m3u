@@ -33,6 +33,8 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_U_2/variant.m3u8
 https://zabava-htlive.cdn.ngenix.net/hls/CH_U_4/variant.m3u8
 #EXTINF:-1 tvg-id="yu-pl7" group-title="Развлекательные",Ю +7
 https://zabava-htlive.cdn.ngenix.net/hls/CH_U_7/variant.m3u8
+#EXTINF:-1 group-title="Развлекательные",7 TV
+https://v4.proofix.ru/7tv-live/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",Fashion
 https://fashionlive.mediacdn.ru/cdn/fashiontv/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",Luxury

@@ -17,8 +17,6 @@ http://online.hiphop.by:9000/8000
 http://radio.gubernia.com:8000/radio4
 #EXTINF:-1 group-title="Радио",Monte Carlo (Монте Карло)
 http://montecarlo.hostingradio.ru/montecarlo96.aacp
-#EXTINF:-1 group-title="Радио",Revolution (Санкт-Петербург)
-http://revolutionradio.ru:8000/live.mp3
 #EXTINF:-1 group-title="Радио",Sfera Music (Украина)
 http://radio.radioshansonplus.com:8000/radio
 #EXTINF:-1 group-title="Радио",Авторадио
@@ -125,8 +123,6 @@ http://radio.myudm.ru:10010/efir
 https://tv.streams.baikal-telecom.net/MCM/index.m3u8
 #EXTINF:-1 group-title="Радио",На семи холмах
 http://emgregion.hostingradio.ru:8064/moscow.radio7.mp3
-#EXTINF:-1 group-title="Радио",Наше радио
-http://nashe1.hostingradio.ru/nashespb128.mp3
 #EXTINF:-1 group-title="Радио",НВ (Украина)
 http://91.218.212.84:8000/radionv.mp3
 #EXTINF:-1 group-title="Радио",Нестандарт
@@ -299,6 +295,8 @@ http://23.105.238.4/gpm-relaxfm495.aacp
 http://radio-remix.ru:8000/radio
 #EXTINF:-1 group-title="Радио",Rock
 http://nashe1.hostingradio.ru/rock-128.mp3
+#EXTINF:-1 group-title="Радио",Studio 21
+http://78.140.197.238:9877/msk_studio21
 #EXTINF:-1 group-title="Радио",Trance Hits
 https://radiorecord.hostingradio.ru/trancehits96.aacp
 #EXTINF:-1 group-title="Радио",Ultra
