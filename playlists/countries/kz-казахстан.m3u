@@ -9,6 +9,8 @@ https://stream.qazcdn.net/ex6r514/jjtv/playlist.m3u8
 http://89.218.30.37/ktklive/live.hq/playlist.m3u8
 #EXTINF:-1 tvg-id="SilkWay.kz" tvg-country="KZ" group-title="Общие",Silk Way
 https://hlspackager.akamaized.net/live/DB/SILKWAY/SILKWAY/SILKWAY.m3u8
+#EXTINF:-1 tvg-id="SilkWayCinema.kz@SD" tvg-country="KZ" group-title="Кино",Silk Way Cinema
+https://stream.qazcdn.net/ex6r514/silkwaycinema/index.m3u8
 #EXTINF:-1 tvg-id="TDK42.kz" tvg-country="KZ",TDK 42
 https://live-tdk42kz.cdnvideo.ru/tdk42kz/tdk42kz_720.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Ulytau.kz" tvg-country="KZ" group-title="Общие",Ulytau

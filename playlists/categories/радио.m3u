@@ -17,6 +17,8 @@ http://online.hiphop.by:9000/8000
 http://radio.gubernia.com:8000/radio4
 #EXTINF:-1 group-title="Радио",Monte Carlo (Монте Карло)
 http://montecarlo.hostingradio.ru/montecarlo96.aacp
+#EXTINF:-1 group-title="Радио",Revolution (Санкт-Петербург)
+http://revolutionradio.ru:8000/live.mp3
 #EXTINF:-1 group-title="Радио",Sfera Music (Украина)
 http://radio.radioshansonplus.com:8000/radio
 #EXTINF:-1 group-title="Радио",Авторадио
@@ -133,8 +135,6 @@ http://icecast-newradio.cdnvideo.ru/newradio3
 http://213.177.106.78:8000/;
 #EXTINF:-1 group-title="Радио",Олимп (Челябинск)
 http://online.olimpfm.ru:8000/olimp_mp3
-#EXTINF:-1 group-title="Радио",Омега (Тольятти)
-http://online.106i9fm.ru:8000/106i9_mp3
 #EXTINF:-1 group-title="Радио",Орфей
 http://orfeyfm.hostingradio.ru:8034/orfeyfm192.mp3
 #EXTINF:-1 group-title="Радио",Панорама
@@ -213,8 +213,6 @@ http://online.radioc.ru:8000/radioc
 http://stream.radiosibir.ru:8090/HQ
 #EXTINF:-1 group-title="Радио",Сибирь (Томск)
 http://185.108.196.182:8090/HQ
-#EXTINF:-1 group-title="Радио",Спутник (Волгоград)
-http://online.volgogradfm.ru:8000/sputnik_mp3
 #EXTINF:-1 group-title="Радио",Спутник (Уфа)
 http://radio.mediacdn.ru/sputnik_fm.mp3
 #EXTINF:-1 group-title="Радио",Старое
@@ -227,8 +225,6 @@ http://195.91.237.50:8000/music128
 https://radiorecord.hostingradio.ru/sd9096.aacp
 #EXTINF:-1 group-title="Радио",Томский Благовест (Томск)
 http://176.65.38.3:8000/;
-#EXTINF:-1 group-title="Радио",Украинская Песня (Украина)
-http://listen6.myradio24.com:9000/50904
 #EXTINF:-1 group-title="Радио",ФМ-на Дону (Ростов-на-Дону)
 http://radio.mediacdn.ru/fm_na_donu.mp3
 #EXTINF:-1 group-title="Радио",Хит

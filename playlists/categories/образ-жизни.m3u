@@ -7,7 +7,5 @@ http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8
 http://178.134.1.158:8081/doktor/index.m3u8
 #EXTINF:-1 tvg-id="OtkritiymirZdorove.ru" tvg-country="RU" group-title="Образ жизни",Открытый мир. Здоровье
 https://v4.proofix.ru/0mir/index.m3u8
-#EXTINF:-1 tvg-id="CityEdenMedZdrav.ru@HD" tvg-country="RU" group-title="Образ жизни",Сити Эдем МедЗдрав
-https://cityeden.catcast.tv/content/47519/index.m3u8
 #EXTINF:-1 tvg-id="WorldFashionChannel.ru" tvg-country="RU" group-title="Образ жизни",World Fashion Channel
 https://cdn.wfc.tv/cdn/stream-eng.m3u8
