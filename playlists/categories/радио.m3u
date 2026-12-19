@@ -17,8 +17,6 @@ http://online.hiphop.by:9000/8000
 http://radio.gubernia.com:8000/radio4
 #EXTINF:-1 group-title="Радио",Monte Carlo (Монте Карло)
 http://montecarlo.hostingradio.ru/montecarlo96.aacp
-#EXTINF:-1 group-title="Радио",Revolution (Санкт-Петербург)
-http://revolutionradio.ru:8000/live.mp3
 #EXTINF:-1 group-title="Радио",Sfera Music (Украина)
 http://radio.radioshansonplus.com:8000/radio
 #EXTINF:-1 group-title="Радио",Авторадио
@@ -125,6 +123,8 @@ http://radio.myudm.ru:10010/efir
 https://tv.streams.baikal-telecom.net/MCM/index.m3u8
 #EXTINF:-1 group-title="Радио",На семи холмах
 http://emgregion.hostingradio.ru:8064/moscow.radio7.mp3
+#EXTINF:-1 group-title="Радио",Наше радио
+http://nashe1.hostingradio.ru/nashespb128.mp3
 #EXTINF:-1 group-title="Радио",НВ (Украина)
 http://91.218.212.84:8000/radionv.mp3
 #EXTINF:-1 group-title="Радио",Нестандарт
@@ -147,10 +147,6 @@ http://195.138.81.134:8000/radio1-256
 http://cdn.pifm.ru/mp3
 #EXTINF:-1 group-title="Радио",Пика
 https://radio.pika-fm.ru:8443/pika.fm
-#EXTINF:-1 group-title="Радио",Пилот - Dance
-http://online.pilotfm.ru:8000/pilot_dance_mp3
-#EXTINF:-1 group-title="Радио",Пилот - Lounge
-http://online.pilotfm.ru:8000/pilot_lounge_mp3
 #EXTINF:-1 group-title="Радио",Пионер
 https://listen10.myradio24.com/pionerfm
 #EXTINF:-1 group-title="Радио",Популярная Классика (Санкт-Петербург)
@@ -207,8 +203,6 @@ http://89.223.45.5:8000/progressive-160
 http://89.223.45.5:8000/space-160
 #EXTINF:-1 group-title="Радио",Серебряный дождь (Екатеринбург)
 http://silverrain.hostingradio.ru/silver128.mp3
-#EXTINF:-1 group-title="Радио",СИ (Екатеринбург)
-http://online.radioc.ru:8000/radioc
 #EXTINF:-1 group-title="Радио",Сибирь
 http://stream.radiosibir.ru:8090/HQ
 #EXTINF:-1 group-title="Радио",Сибирь (Томск)
@@ -225,6 +219,8 @@ http://195.91.237.50:8000/music128
 https://radiorecord.hostingradio.ru/sd9096.aacp
 #EXTINF:-1 group-title="Радио",Томский Благовест (Томск)
 http://176.65.38.3:8000/;
+#EXTINF:-1 group-title="Радио",Украинская Песня (Украина)
+http://listen6.myradio24.com:9000/50904
 #EXTINF:-1 group-title="Радио",ФМ-на Дону (Ростов-на-Дону)
 http://radio.mediacdn.ru/fm_na_donu.mp3
 #EXTINF:-1 group-title="Радио",Хит
