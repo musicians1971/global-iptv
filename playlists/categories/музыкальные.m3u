@@ -113,6 +113,8 @@ https://strm.mixlive.eu/mixfm/index.m3u8
 http://217.79.184.52/Nostalgia/index.m3u8
 #EXTINF:-1 group-title="Музыкальные",NZTV
 https://kinowalk.hopto.org/nztv_live
+#EXTINF:-1 group-title="Музыкальные",OldClip
+https://kinowalk.hopto.org/oldclip_live
 #EXTINF:-1 group-title="Музыкальные",Oxygen
 https://oxygenmusic.hu:2443/hls/oxygenmusic.m3u8
 #EXTINF:-1 group-title="Музыкальные",PMC Royale
@@ -127,6 +129,8 @@ https://listen.powerapp.com.tr/dance/dance.smil/playlist.m3u8
 https://listen.powerapp.com.tr/plove/love.smil/playlist.m3u8
 #EXTINF:-1 group-title="Музыкальные",radio m2o
 http://streamcdnm5-4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/uhdWBlkC1AoO/index.m3u8
+#EXTINF:-1 group-title="Музыкальные",Retro Music
+http://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8
 #EXTINF:-1 group-title="Музыкальные",RetroMusic
 https://kinowalk.hopto.org/retromus_live
 #EXTINF:-1 group-title="Музыкальные",SANSEY_RU
@@ -175,7 +179,13 @@ https://hls.vantagetv.ee/vrock_stream/index.m3u8
 https://kinowalk.hopto.org/vb_edh90sanddh90s_live
 #EXTINF:-1 group-title="Музыкальные",VB_GH_and_RandB
 https://kinowalk.hopto.org/gh_and_randb_live
+#EXTINF:-1 group-title="Музыкальные",VBRusDancePops80-90
+https://kinowalk.hopto.org/vbrusdancepops80_live
 #EXTINF:-1 group-title="Музыкальные",Vevo Reggaeton & TrapHD
 https://amagicloud-medialive-common016.s3.amazonaws.com/vevo_reggaeton-localnow/playlist.m3u8
+#EXTINF:-1 group-title="Музыкальные",VoiceOver Radio
+https://tvservices.fullhd-streaming.com:3941/multi_web/play_720.m3u8
 #EXTINF:-1 group-title="Музыкальные",Wording Radio
 http://tv02.zas.media:1935/wordingtv/wordingtv/index.m3u8
+#EXTINF:-1 group-title="Музыкальные",XPTV1
+https://janus.xpbroadcasting.com:8443/hls/xptv1.m3u8

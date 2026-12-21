@@ -67,8 +67,6 @@ http://radio05.ru:8000/radio_dagestan_128
 https://schoolradio.hostingradio.ru:18026/schoolradio128.mp3
 #EXTINF:-1 group-title="Радио",Детское
 http://23.105.238.4/gpm-detifm495.aacp
-#EXTINF:-1 group-title="Радио",Джем
-https://online.jamfm.ru/jam_aacplus?v=1743007755223
 #EXTINF:-1 group-title="Радио",Диполь (Тюмень)
 http://icecast.sibinformburo.cdnvideo.ru:8000/dipolfm
 #EXTINF:-1 group-title="Радио",Дорожное
@@ -229,8 +227,6 @@ http://hitfm.hostingradio.ru/hitfm128.mp3
 http://188.93.129.110:8000/fm1018
 #EXTINF:-1 group-title="Радио",Центр
 https://centrfm.dc.beltelecom.by/centrfm/livestream/playlist.m3u8
-#EXTINF:-1 group-title="Радио",Чипльдук
-http://radio.4duk.ru/4duk256.mp3
 #EXTINF:-1 group-title="Радио",Шансон
 https://chanson.hostingradio.ru:8041/chanson256.mp3
 #EXTINF:-1 group-title="Радио",Шок (Санкт-Петербург)
