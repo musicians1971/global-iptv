@@ -1,6 +1,4 @@
 #EXTM3U
-#EXTINF:-1 group-title="Религиозные",Благая Весть
-http://bv.mediacdn.ru/cdn/blagvest/playlist.m3u8
 #EXTINF:-1 group-title="Религиозные",Бог Благ
 https://glorystarplus.tv/BogBlagTV/index.m3u8
 #EXTINF:-1 group-title="Религиозные",МузСоюз

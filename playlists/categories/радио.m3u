@@ -115,6 +115,8 @@ http://maximum.hostingradio.ru/maximum128.mp3
 http://icecast.mediaalliance.cdnvideo.ru/mediaalliance
 #EXTINF:-1 group-title="Радио",Милицейская Волна
 http://radiomv.hostingradio.ru/radiomv256.mp3
+#EXTINF:-1 group-title="Радио",Модель для сборки
+http://mds-station.com:8000/mds
 #EXTINF:-1 group-title="Радио",Москва FM
 http://icecast.vgtrk.cdnvideo.ru/moscowfm128
 #EXTINF:-1 group-title="Радио",Моя Удмуртия (Ижевск)
