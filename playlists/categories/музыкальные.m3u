@@ -9,14 +9,14 @@ https://rt-vlg-kzn-htlive.cdn.ngenix.net/hls/CH_R05_MAIDAN/variant.m3u8
 https://public.streaming.matur-tv.ru/hls/h264_aac/stream.m3u8
 #EXTINF:-1 group-title="Музыкальные",МузCOVERрадио
 https://kinowalk.hopto.org/muzcoverradio_live
+#EXTINF:-1 group-title="Музыкальные",Музыка 1 International
+https://kino-1.catcast.tv/content/37745/index.m3u8
 #EXTINF:-1 group-title="Музыкальные",Музыка 10
 https://rpn3.bozztv.com/dvrfl07/ushba-t5/index.m3u8
 #EXTINF:-1 group-title="Музыкальные",Музыка 11
 https://rpn3.bozztv.com/dvrfl07/ushba-m2/index.m3u8
 #EXTINF:-1 group-title="Музыкальные",Музыка 2
 https://rpn3.bozztv.com/dvrfl07/ushba-t2/index.m3u8
-#EXTINF:-1 group-title="Музыкальные",Музыка 2 International
-https://kino-1.catcast.tv/content/37742/index.m3u8
 #EXTINF:-1 group-title="Музыкальные",Музыка 3
 https://rpn3.bozztv.com/dvrfl07/ushba-t3/index.m3u8
 #EXTINF:-1 group-title="Музыкальные",Музыка 4
@@ -33,7 +33,7 @@ https://rpn3.bozztv.com/dvrfl07/ushba-RogerWaters/index.m3u8
 http://hls-video01.cdnvideo.ru/video01/video01_480.sdp/playlist.m3u8
 #EXTINF:-1 group-title="Музыкальные",Сигма | ЯНАО
 https://lifecam.sigma-ktv.ru/ctv/index.m3u8
-#EXTINF:-1 group-title="Музыкальные",Сигма КТВ| ЯНАО
+#EXTINF:-1 group-title="Музыкальные",Сигма КТВ | ЯНАО
 https://lifecam.sigma-ktv.ru/eshche/index.m3u8
 #EXTINF:-1 group-title="Музыкальные",3ABN Praise Him
 https://3abn.bozztv.com/3abn1/PraiseHim/smil:PraiseHim.smil/playlist.m3u8
@@ -51,8 +51,6 @@ http://edge11.vedge.infomaniak.com/livecast/ik:bblackcaribbean/chunklist.m3u8
 http://edge11.vedge.infomaniak.com/livecast/ik:bblackclassik/chunklist.m3u8
 #EXTINF:-1 group-title="Музыкальные",Blues Music
 https://rpn3.bozztv.com/dvrfl07/ushba0/index.m3u8
-#EXTINF:-1 group-title="Музыкальные",Bridge Deluxe
-http://5.188.159.128:8070/Bridge_TV_Deluxe/index.m3u8
 #EXTINF:-1 group-title="Музыкальные",bstmsc
 https://kinowalk.hopto.org/bstmsc_live
 #EXTINF:-1 group-title="Музыкальные",Carac
@@ -65,8 +63,6 @@ http://194.26.229.213/chdtv_ru_rock/index.m3u8
 https://a-cdn.klowdtv.com/live3/clubbingtv_720p/playlist.m3u8
 #EXTINF:-1 group-title="Музыкальные",Company
 https://company.fluid.stream/CompanyTV/smil:Company_ALL.smil/playlist_slita.m3u8
-#EXTINF:-1 group-title="Музыкальные",CZM Music
-https://kinowalk.hopto.org/czmmusic_live
 #EXTINF:-1 group-title="Музыкальные",Dance FM
 https://5eaccbab48461.streamlock.net:1936/dancefm_1/dancefm_1/playlist.m3u8
 #EXTINF:-1 group-title="Музыкальные",Dance TV Algorhythm
@@ -155,12 +151,8 @@ https://dash4.antik.sk/live/test_stingray_iconcerts_hd_hevc50/playlist.m3u8
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=4591
 #EXTINF:-1 group-title="Музыкальные",Stingray Naturescape
 https://stream.ads.ottera.tv/cl/240211cn4j7g65sur7fq378vpg/1920x1080_5711200_3_f.m3u8
-#EXTINF:-1 group-title="Музыкальные",Super Six
-https://5db313b643fd8.streamlock.net:443/SUPERSIXLombardia/SUPERSIXLombardia/playlist.m3u8
 #EXTINF:-1 group-title="Музыкальные",That's 90s 00s
 http://amg01076-amg01076c19-rakuten-gb-8653.playouts.now.amagi.tv/playlist/amg01076-lightning-now90s00s-rakutengb/playlist.m3u8
-#EXTINF:-1 group-title="Музыкальные",TMF RUS
-https://edge1-eu-west.picarto.tv/stream/hls/golive+TMFRUS/index.m3u8
 #EXTINF:-1 group-title="Музыкальные",Trace Urban
 https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="Музыкальные",TVM3
@@ -185,7 +177,5 @@ https://kinowalk.hopto.org/vbrusdancepops80_live
 https://amagicloud-medialive-common016.s3.amazonaws.com/vevo_reggaeton-localnow/playlist.m3u8
 #EXTINF:-1 group-title="Музыкальные",VoiceOver Radio
 https://tvservices.fullhd-streaming.com:3941/multi_web/play_720.m3u8
-#EXTINF:-1 group-title="Музыкальные",Wording Radio
-http://tv02.zas.media:1935/wordingtv/wordingtv/index.m3u8
 #EXTINF:-1 group-title="Музыкальные",XPTV1
 https://janus.xpbroadcasting.com:8443/hls/xptv1.m3u8

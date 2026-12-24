@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 group-title="Кинозалы Kinowalk",АPRICUS
+https://kinowalk.hopto.org/apricus_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk",Видеокассета
 https://kinowalk.hopto.org/vhs90e_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk",Все в одном
@@ -33,18 +35,14 @@ https://kinowalk.hopto.org/toxa_stream_live
 https://kinowalk.hopto.org/ddator_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk",Фильмоскоп
 https://kinowalk.hopto.org/filmscope_live
-#EXTINF:-1 group-title="Кинозалы Kinowalk",Фильмы и сериалы
-https://kinowalk.hopto.org/id582512126_live
+#EXTINF:-1 group-title="Кинозалы Kinowalk",Х-TV
+https://kinowalk.hopto.org/durkalive_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk",Эквилибриум
 https://kinowalk.hopto.org/equilibrium_live
-#EXTINF:-1 group-title="Кинозалы Kinowalk",Эра VHS
-https://kinowalk.hopto.org/vhs90s_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk",1st_witch
 https://kinowalk.hopto.org/witch_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk",Aisman
 https://kinowalk.hopto.org/aisman_live
-#EXTINF:-1 group-title="Кинозалы Kinowalk",Alex.Films
-https://kinowalk.hopto.org/alex.films_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk",Baragozz
 https://kinowalk.hopto.org/baragozz_tv_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk",Blockbusters Time
@@ -61,6 +59,8 @@ https://kinowalk.hopto.org/zsmedia_live
 https://kinowalk.hopto.org/filmsserialseveryday_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk",FoxKids
 https://kinowalk.hopto.org/foxkids_remastered_live
+#EXTINF:-1 group-title="Кинозалы Kinowalk",FRXNKL1N
+https://kinowalk.hopto.org/frxnkl1n_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk",grislytoe
 https://kinowalk.hopto.org/grislytoe_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk",IGROComp
@@ -79,12 +79,8 @@ https://kinowalk.hopto.org/kinowalk_live
 https://kinowalk.hopto.org/kycman_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk",LampoTV
 https://kinowalk.hopto.org/lampotv_live
-#EXTINF:-1 group-title="Кинозалы Kinowalk",LifeZ
-https://kinowalk.hopto.org/zhekos_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk",MovieToper
 https://kinowalk.hopto.org/movietoper_live
-#EXTINF:-1 group-title="Кинозалы Kinowalk",Priest_kod
-https://kinowalk.hopto.org/priest_kod_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk",RE_BOOT
 https://kinowalk.hopto.org/re_boot_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk",Scripach
@@ -95,8 +91,6 @@ https://kinowalk.hopto.org/selecaotv_live
 https://kinowalk.hopto.org/selecaotv1_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk",Serial4u
 https://kinowalk.hopto.org/serial4u_live
-#EXTINF:-1 group-title="Кинозалы Kinowalk",SerialTV
-https://kinowalk.hopto.org/serialtv_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk",swat2k
 https://kinowalk.hopto.org/swat2k_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk",TimeToHorror
@@ -107,8 +101,6 @@ https://kinowalk.hopto.org/timetomovie_live
 https://kinowalk.hopto.org/topmoment_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk",TopMoment Live
 https://kinowalk.hopto.org/topmomentlive_live
-#EXTINF:-1 group-title="Кинозалы Kinowalk",Tyty
-https://kinowalk.hopto.org/tytytv_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk",VHS Forever
 https://kinowalk.hopto.org/vhs-forever_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk",VHS Store
