@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="Balastan.kg" tvg-country="KG" group-title="Детские",Баластан
+https://stream.utrk.kg/tv/balastan/playlist.m3u8
+#EXTINF:-1 tvg-id="Madaniyat.kg" tvg-country="KG" group-title="Культура",Маданият
+https://stream.utrk.kg/tv/madanyat/playlist.m3u8
+#EXTINF:-1 tvg-id="UTRK.kg" tvg-country="KG" group-title="Общие",УТРК
+https://stream.utrk.kg/tv/utrk2026/playlist.m3u8

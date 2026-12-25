@@ -1,6 +1,8 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="Belarus3.by" tvg-country="BY" group-title="Культура",Беларусь 3
 https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus3.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Madaniyat.kg" tvg-country="KG" group-title="Культура",Маданият
+https://stream.utrk.kg/tv/madanyat/playlist.m3u8
 #EXTINF:-1 tvg-id="ART.ru" tvg-country="RU" group-title="Культура",АРТ
 http://89.104.114.24:8080/art/index.m3u8
 #EXTINF:-1 tvg-id="Ministerstvoidey.ru" tvg-country="RU" group-title="Культура",Министерство идей

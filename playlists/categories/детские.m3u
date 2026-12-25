@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="Balastan.kg" tvg-country="KG" group-title="Детские",Баластан
+https://stream.utrk.kg/tv/balastan/playlist.m3u8
 #EXTINF:-1 group-title="Детские",Маша и Медведь
 https://rpn3.bozztv.com/dvrfl07/ushba79/index.m3u8
 #EXTINF:-1 group-title="Детские",Мультимания
@@ -56,4 +58,4 @@ http://213.91.179.28:8000/play/a08g
 #EXTINF:-1 tvg-id="CartoonitoCEE.uk" tvg-country="UK" group-title="Детские",Cartoonito CEE
 http://213.91.179.28:8000/play/a0c7
 #EXTINF:-1 tvg-id="BabyFirst.us" tvg-country="US" group-title="Детские",BabyFirst
-http://168.196.127.137:6001/play/a06j/index.m3u8
+http://181.78.106.127:5000/play/a0sa/index.m3u8
