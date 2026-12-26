@@ -155,6 +155,8 @@ http://radio-spb.rusk.ru:8000/stream
 http://inhold.org:8000/primvolna-artem
 #EXTINF:-1 group-title="Радио",Радио Москвы
 http://icecast.vgtrk.cdnvideo.ru/moscowtalk128
+#EXTINF:-1 group-title="Радио",Радонеж
+https://icecast-radonezh.cdnvideo.ru/rad128
 #EXTINF:-1 group-title="Радио",Рация (Беларусь)
 http://air.racyja.com:8000/racja320
 #EXTINF:-1 group-title="Радио",РБК
@@ -187,6 +189,8 @@ http://listen1.myradio24.com/2761
 http://23.105.238.4/gpm-romantika495.aacp
 #EXTINF:-1 group-title="Радио",Русское
 http://rusradio.hostingradio.ru/rusradio96.aacp
+#EXTINF:-1 group-title="Радио",Самарское Губернское (Самара)
+http://46.20.71.66:8000/fm
 #EXTINF:-1 group-title="Радио",Седьмое небо (Псков)
 http://91.201.117.219:8000/stream
 #EXTINF:-1 group-title="Радио",Сектор - 90s

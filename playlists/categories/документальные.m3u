@@ -12,6 +12,6 @@ https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772a
 #EXTINF:-1 tvg-id="LoveNature.ca" tvg-country="CA" group-title="Документальные",Love Nature
 http://88.212.15.50/live/test_love_nature_uhd_atktv/playlist.m3u8
 #EXTINF:-1 tvg-id="DocuBox.nl" tvg-country="NL" group-title="Документальные",DocuBox
-https://dash3.antik.sk/live/test_docubox_medium_atk/playlist.m3u8
+http://194.213.121.1:4321/udp/228.0.0.226:1234
 #EXTINF:-1 tvg-id="InvestigationDiscoveryEurope.us" tvg-country="US" group-title="Документальные",Investigation Discovery Europe
 http://edge02.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8

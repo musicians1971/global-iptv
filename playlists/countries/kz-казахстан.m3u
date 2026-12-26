@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="MTRK.kz" tvg-country="KZ" group-title="Общие",МТРК
+#EXTINF:-1 tvg-id="MTRK.kz@SD" tvg-country="KZ" group-title="Общие",МТРК
 https://tvcdn01.oktv.kz/tv/mtrk/playlist.m3u8
 #EXTINF:-1 tvg-id="RikaTV.kz" tvg-country="KZ" group-title="Общие",Рика ТВ
 https://live-rikatv.cdnvideo.ru/rikatv/rikatv_tcode.sdp/playlist.m3u8
