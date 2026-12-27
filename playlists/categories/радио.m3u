@@ -109,8 +109,6 @@ http://radio-server.imfurry.ru:8000/iceleo192
 http://a2.radioheart.ru:8015/admin
 #EXTINF:-1 group-title="Радио",Максимум
 http://maximum.hostingradio.ru/maximum128.mp3
-#EXTINF:-1 group-title="Радио",Мелодия (Воронеж)
-http://icecast.mediaalliance.cdnvideo.ru/mediaalliance
 #EXTINF:-1 group-title="Радио",Милицейская Волна
 http://radiomv.hostingradio.ru/radiomv256.mp3
 #EXTINF:-1 group-title="Радио",Модель для сборки
