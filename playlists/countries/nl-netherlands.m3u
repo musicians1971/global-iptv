@@ -1,7 +1,7 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="TVRain.nl@SD" tvg-country="NL" group-title="Netherlands",Дождь
-https://wl.tvrain.tv/transcode/ngrp:ses_all/playlist.m3u8
 #EXTINF:-1 tvg-id="DocuBox.nl" tvg-country="NL" group-title="Документальные",DocuBox
 http://194.213.121.1:4321/udp/228.0.0.226:1234
 #EXTINF:-1 tvg-id="FightBox.nl" tvg-country="NL" group-title="Спорт",FightBox
 https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8
+#EXTINF:-1 tvg-id="TVRain.nl@SD" tvg-country="NL" group-title="Netherlands",TV Rain
+https://wl.tvrain.tv/transcode/ngrp:ses_all/playlist.m3u8

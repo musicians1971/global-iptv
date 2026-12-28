@@ -119,6 +119,8 @@ https://live.antenna-tv.com/sovetskie-detektivy/index.m3u8
 https://live.antenna-tv.com/sovetskie-komedii/index.m3u8
 #EXTINF:-1 group-title="Кинозалы Antenna",Советское
 https://live.antenna-tv.com/sovetskoe/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna",Супергерои
+https://live.antenna-tv.com/supergeroi/index.m3u8
 #EXTINF:-1 group-title="Кинозалы Antenna",Турецкое
 https://live.antenna-tv.com/tureckoe/index.m3u8
 #EXTINF:-1 group-title="Кинозалы Antenna",Тюрьма и побег

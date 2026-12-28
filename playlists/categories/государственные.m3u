@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="DumaTV.ru" tvg-country="RU" group-title="Государственные",Дума ТВ
+#EXTINF:-1 tvg-id="DumaTV.ru" tvg-country="RU" group-title="Государственные",Duma TV
 http://185.23.80.23:8080/DumaTV/index.m3u8
-#EXTINF:-1 tvg-id="RadaTV.ua" tvg-country="UA" group-title="Государственные",Верховна Рада України
+#EXTINF:-1 tvg-id="RadaTV.ua" tvg-country="UA" group-title="Государственные",Rada TV
 https://cdn15.live-tv.cloud/ua_infinitas_tv/rada-abr/playlist.m3u8
