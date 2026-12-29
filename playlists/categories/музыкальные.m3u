@@ -51,8 +51,6 @@ http://edge11.vedge.infomaniak.com/livecast/ik:bblackcaribbean/chunklist.m3u8
 http://edge11.vedge.infomaniak.com/livecast/ik:bblackclassik/chunklist.m3u8
 #EXTINF:-1 group-title="Музыкальные",Blues Music
 https://rpn3.bozztv.com/dvrfl07/ushba0/index.m3u8
-#EXTINF:-1 group-title="Музыкальные",bstmsc
-https://kinowalk.hopto.org/bstmsc_live
 #EXTINF:-1 group-title="Музыкальные",Carac
 http://event.vedge.infomaniak.com/livecast/event.stream/playlist.m3u8
 #EXTINF:-1 group-title="Музыкальные",CHD Rock
@@ -113,8 +111,6 @@ https://strm.mixlive.eu/mixfm/index.m3u8
 http://217.79.184.52/Nostalgia/index.m3u8
 #EXTINF:-1 group-title="Музыкальные",NEZABUDKA
 https://kinowalk.hopto.org/nezabudka_live
-#EXTINF:-1 group-title="Музыкальные",NZTV
-https://kinowalk.hopto.org/nztv_live
 #EXTINF:-1 group-title="Музыкальные",OldClip
 https://kinowalk.hopto.org/oldclip_live
 #EXTINF:-1 group-title="Музыкальные",Oxygen
@@ -175,13 +171,9 @@ https://hls.vantagetv.co.uk/vmusicuk_stream/index.m3u8
 https://hls.vantagetv.ee/vrock_stream/index.m3u8
 #EXTINF:-1 group-title="Музыкальные",VB_EDH90sandDH90s
 https://kinowalk.hopto.org/vb_edh90sanddh90s_live
-#EXTINF:-1 group-title="Музыкальные",VB_GH_and_RandB
-https://kinowalk.hopto.org/gh_and_randb_live
 #EXTINF:-1 group-title="Музыкальные",VBRusDancePops80-90
 https://kinowalk.hopto.org/vbrusdancepops80_live
 #EXTINF:-1 group-title="Музыкальные",Vevo Reggaeton & TrapHD
 https://amagicloud-medialive-common016.s3.amazonaws.com/vevo_reggaeton-localnow/playlist.m3u8
-#EXTINF:-1 group-title="Музыкальные",VoiceOver Radio
-https://tvservices.fullhd-streaming.com:3941/multi_web/play_720.m3u8
 #EXTINF:-1 group-title="Музыкальные",XPTV1
 https://janus.xpbroadcasting.com:8443/hls/xptv1.m3u8

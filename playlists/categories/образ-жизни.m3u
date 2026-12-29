@@ -7,3 +7,5 @@ https://v4.proofix.ru/0mir/index.m3u8
 http://178.134.1.158:8081/doktor/index.m3u8
 #EXTINF:-1 tvg-id="FashionTV.ru@SD" tvg-country="RU" group-title="Образ жизни",FashionTV
 http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8
+#EXTINF:-1 tvg-id="TLC.ru" tvg-country="RU" group-title="Образ жизни",TLC
+http://217.113.17.129/Tlc/index.m3u8
