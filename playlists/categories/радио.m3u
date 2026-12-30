@@ -121,6 +121,8 @@ http://icecast.vgtrk.cdnvideo.ru/moscowfm128
 http://radio.myudm.ru:10010/efir
 #EXTINF:-1 group-title="Радио",МСМ
 https://tv.streams.baikal-telecom.net/MCM/index.m3u8
+#EXTINF:-1 group-title="Радио",На семи холмах
+http://emgregion.hostingradio.ru:8064/moscow.radio7.mp3
 #EXTINF:-1 group-title="Радио",Наше радио
 http://nashe1.hostingradio.ru/nashespb128.mp3
 #EXTINF:-1 group-title="Радио",НВ (Украина)

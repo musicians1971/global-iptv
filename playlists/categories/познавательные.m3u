@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 group-title="Познавательные",RTД
+https://rt-rtd.rttv.com/live/rtdoc/playlist.m3u8
 #EXTINF:-1 group-title="Познавательные",Univer Универ
 http://cdn.universmotri.ru/live/smil:mbr.smil/playlist.m3u8
 #EXTINF:-1 group-title="Познавательные",Авто 24
