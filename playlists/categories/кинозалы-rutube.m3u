@@ -75,6 +75,8 @@ https://bl.rutube.ru/livestream/09e51eefa939595a4ac67182c6fb3e4e/index.m3u8?s=Sd
 https://bl.rutube.ru/livestream/4965b7b928c4a143d708ab424be01d37/index.m3u8?s=7y3_hJj-ctMQlqutKwZgDA&e=2097192833
 #EXTINF:-1 group-title="Кинозалы Rutube",Кинолаффка
 https://bl.rutube.ru/livestream/3b7d1499da9396462bfd17282d758d30/index.m3u8?s=BRP1-xdKcp_An8IGzRTh4w&e=2097192833
+#EXTINF:-1 group-title="Кинозалы Rutube",Ключайка
+https://bl.rutube.ru/livestream/ed497bdb28846536f3928849f8f7e469/index.m3u8?s=WWdk4KZ8pSY3wiQ3X4qrhA&e=2097192874
 #EXTINF:-1 group-title="Кинозалы Rutube",Комедийные
 https://bl.rutube.ru/livestream/7758ac4d77fac95e187144ee2c8b368d/index.m3u8?s=CBh-ML6jsnnUAjTS-UCP7w&e=2097192837
 #EXTINF:-1 group-title="Кинозалы Rutube",Крик
@@ -91,8 +93,6 @@ https://bl.rutube.ru/livestream/dd022de9cc6c8af89409513fa0a6117a/index.m3u8?s=bL
 https://bl.rutube.ru/livestream/b04fc212802bbf7ec94768c029e54aa9/index.m3u8?s=PxMZcpt76COiPH4EwWL3hw&e=2070623508
 #EXTINF:-1 group-title="Кинозалы Rutube",Липецкое время
 https://bl.rutube.ru/livestream/23afd7debed1cfc7a8efa0827c24d836/index.m3u8?s=IOkUTZHoPSqNn0IukRgYNw&e=2070623511
-#EXTINF:-1 group-title="Кинозалы Rutube",ЛТВ Люберцы
-https://bl.rutube.ru/livestream/067561b5754d0b7844762fa92939716b/index.m3u8?s=cY-CjwEVHcIm6bU38AMKPw&e=2097192852
 #EXTINF:-1 group-title="Кинозалы Rutube",Магас
 https://bl.rutube.ru/livestream/15bb032337c7425983757d211713eb7d/index.m3u8?s=4Ut8AGEdk6Ply73MW9EIew&e=2097192866
 #EXTINF:-1 tvg-id="mir-24" group-title="Кинозалы Rutube",Мир 24
@@ -151,6 +151,8 @@ https://bl.rutube.ru/livestream/dce1080977de5e89dcbd1dd24d014b4e/index.m3u8?s=Jo
 https://bl.rutube.ru/livestream/e07fffc5eb21f98a5ade09e825d7095a/index.m3u8?s=tX9WziVdJoZsMgxZPqIVMQ&e=2097192854
 #EXTINF:-1 group-title="Кинозалы Rutube",Свое Ставрополь
 https://bl.rutube.ru/livestream/1932f750f00f3a742a1d90c62d0076ad/index.m3u8?s=bKt4uDI3D1C9QhS1M_rV1w&e=2097192859
+#EXTINF:-1 group-title="Кинозалы Rutube",Смайл
+https://bl.rutube.ru/livestream/2f052691c75d72b3ed7f3c33ea956a41/index.m3u8?s=u5w2WvxzjiE9JBeCX06rEg&e=2096976043
 #EXTINF:-1 group-title="Кинозалы Rutube",Союзный
 https://bl.rutube.ru/livestream/46c03b7f1a7255326900f4a60a9b44e0/index.m3u8?s=vbnHdt_1ME7w0ugoljQnjg&e=2093347105
 #EXTINF:-1 group-title="Кинозалы Rutube",Среда
@@ -227,3 +229,5 @@ https://bl.rutube.ru/livestream/9ae8e8a6dc58bdad66190475f9872ecd/index.m3u8?s=19
 https://bl.rutube.ru/livestream/4196566bc9c3b7b854074ad1a9a2db36/index.m3u8?s=mV0hdukRYCk66QY3QP9aXw&e=2097192830
 #EXTINF:-1 group-title="Кинозалы Rutube",UTV
 https://bl.rutube.ru/livestream/673b559e08f8b99d65a4e8fbbceb911b/index.m3u8?s=sNVLQn9H5pMiBWGPSUUPKQ&e=2097192851
+#EXTINF:-1 group-title="Кинозалы Rutube",World Fashion
+https://bl.rutube.ru/livestream/ee6a3d5ba98066c2aaace3c428a3170c/index.m3u8?s=TfcEB9VT07ECfJijQAE2TQ&e=2097192843

@@ -33,12 +33,6 @@ https://rpn3.bozztv.com/dvrfl07/ushba66/index.m3u8
 https://rpn3.bozztv.com/dvrfl07/ushba-RogerWaters/index.m3u8
 #EXTINF:-1 group-title="Музыкальные",Новое Радио
 http://hls-video01.cdnvideo.ru/video01/video01_480.sdp/playlist.m3u8
-#EXTINF:-1 group-title="Музыкальные",Сигма | ЯНАО
-https://lifecam.sigma-ktv.ru/ctv/index.m3u8
-#EXTINF:-1 group-title="Музыкальные",Сигма КТВ | ЯНАО
-https://lifecam.sigma-ktv.ru/eshche/index.m3u8
-#EXTINF:-1 group-title="Музыкальные",Шансон ТВ
-https://hls-shansontv.cdnvideo.ru/shansontv/shansontv-sd.smil/index.m3u8
 #EXTINF:-1 group-title="Музыкальные",3ABN Praise Him
 https://3abn.bozztv.com/3abn1/PraiseHim/smil:PraiseHim.smil/playlist.m3u8
 #EXTINF:-1 group-title="Музыкальные",51 Radio
@@ -67,8 +61,6 @@ http://194.26.229.213/chdtv_ru_rock/index.m3u8
 https://a-cdn.klowdtv.com/live3/clubbingtv_720p/playlist.m3u8
 #EXTINF:-1 group-title="Музыкальные",Company
 https://company.fluid.stream/CompanyTV/smil:Company_ALL.smil/playlist_slita.m3u8
-#EXTINF:-1 group-title="Музыкальные",CZM Music
-https://kinowalk.hopto.org/czmmusic_live
 #EXTINF:-1 group-title="Музыкальные",Dance FM
 https://5eaccbab48461.streamlock.net:1936/dancefm_1/dancefm_1/playlist.m3u8
 #EXTINF:-1 group-title="Музыкальные",Dance TV Algorhythm
@@ -107,8 +99,6 @@ https://rpn3.bozztv.com/dvrfl07/ushba-mafia/index.m3u8
 https://bss1.neterra.tv/magictv/magictv.m3u8
 #EXTINF:-1 group-title="Музыкальные",Magic TV
 https://tv.broadcasting.ro/magictv/925f90db-5c88-4190-a53d-5163cdffe6f4.m3u8
-#EXTINF:-1 group-title="Музыкальные",Mezzo
-http://live-3.otcnet.ru/Mezzo/index.m3u8
 #EXTINF:-1 group-title="Музыкальные",Midnight Lust Music
 https://rpn3.bozztv.com/dvrfl07/ushba-midnightlustmusic/index.m3u8
 #EXTINF:-1 group-title="Музыкальные",Mix
@@ -177,8 +167,6 @@ https://hls.vantagetv.co.uk/vmusicuk_stream/index.m3u8
 https://hls.vantagetv.ee/vrock_stream/index.m3u8
 #EXTINF:-1 group-title="Музыкальные",VB_EDH90sandDH90s
 https://kinowalk.hopto.org/vb_edh90sanddh90s_live
-#EXTINF:-1 group-title="Музыкальные",VB_GH_and_RandB
-https://kinowalk.hopto.org/gh_and_randb_live
 #EXTINF:-1 group-title="Музыкальные",VBRusDancePops80-90
 https://kinowalk.hopto.org/vbrusdancepops80_live
 #EXTINF:-1 group-title="Музыкальные",Vevo Reggaeton & TrapHD
