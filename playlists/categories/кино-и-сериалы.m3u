@@ -1,8 +1,14 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="tv1000-russkoe-kino" group-title="Кино и сериалы",Viju TV1000 Русское
 https://flussonic.mkpnet.ru/tv-7510472b0133abb2/video.m3u8
+#EXTINF:-1 group-title="Кино и сериалы",Видеокассета
+https://hls.goodgame.ru/hls/176975.m3u8
 #EXTINF:-1 group-title="Кино и сериалы",Всё ТВ HD
 https://zabava-htlive.cdn.ngenix.net/hls/CH_VSETVHD/variant.m3u8
+#EXTINF:-1 group-title="Кино и сериалы",Детское кино International
+http://195.209.212.23:8081/hls/Detskoe_Kino_int/playlist.m3u8
+#EXTINF:-1 group-title="Кино и сериалы",Кино 1 International
+http://195.209.212.23:8081/hls/Kino_1_int/playlist.m3u8
 #EXTINF:-1 group-title="Кино и сериалы",КиноМеню
 https://stitch.teletarget.ru/vintera/kinomenu/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы",Киносезон
@@ -13,12 +19,18 @@ http://185.121.1.163:8083/Kinohit/index.m3u8
 https://serv25.vintera.tv/dai/k_kino_dai_scte-35/playlist.m3u8
 #EXTINF:-1 tvg-id="doverie" group-title="Кино и сериалы",Москва Доверие
 https://rt-mos-htlive.cdn.ngenix.net/hls/CH_R04_DOVERIE/variant.m3u8
-#EXTINF:-1 group-title="Кино и сериалы",Пёс
-https://cdn-dvr.ntv.ru/Pes/tracks-v1a1/rewind-240.ts.m3u8
 #EXTINF:-1 group-title="Кино и сериалы",Советское кино
 http://stitch.teletarget.ru/vintera/sovietmovie/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы",Kinoteatr
 http://185.121.1.163:8083/Kinoteatr/index.m3u8
+#EXTINF:-1 group-title="Кино и сериалы",One
+https://flu.oneitv.cfd/one/index.m3u8
+#EXTINF:-1 group-title="Кино и сериалы",One +2
+https://flu.oneitv.cfd/one2/index.m3u8
+#EXTINF:-1 group-title="Кино и сериалы",One +4
+https://flu.oneitv.cfd/one4/index.m3u8
+#EXTINF:-1 group-title="Кино и сериалы",One +7
+https://flu.oneitv.cfd/one7/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы",OVAA
 http://tv.tuva.ru/ovaa/index.m3u8
 #EXTINF:-1 tvg-id="viasat-history" group-title="Кино и сериалы",Viju History

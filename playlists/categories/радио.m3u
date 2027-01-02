@@ -11,6 +11,8 @@ http://95.104.192.220:8001/radio2x2.ogg
 http://81.23.194.18:8010/radio3.mp3
 #EXTINF:-1 group-title="Радио",54 (Новосибирск)
 http://91.202.68.50:8000/;stream.mp3
+#EXTINF:-1 group-title="Радио",HIPHOPBY (Беларусь)
+http://online.hiphop.by:9000/8000
 #EXTINF:-1 group-title="Радио",Mix (Хабаровск)
 http://radio.gubernia.com:8000/radio4
 #EXTINF:-1 group-title="Радио",Monte Carlo (Монте Карло)
@@ -219,8 +221,6 @@ http://176.65.38.3:8000/;
 http://listen6.myradio24.com:9000/50904
 #EXTINF:-1 group-title="Радио",ФМ-на Дону (Ростов-на-Дону)
 http://radio.mediacdn.ru/fm_na_donu.mp3
-#EXTINF:-1 group-title="Радио",Хит
-http://hitfm.hostingradio.ru/hitfm128.mp3
 #EXTINF:-1 group-title="Радио",Хорошего Настроения (Хабаровск)
 http://188.93.129.110:8000/fm1018
 #EXTINF:-1 group-title="Радио",Центр

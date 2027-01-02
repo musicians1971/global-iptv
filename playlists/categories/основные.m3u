@@ -31,13 +31,13 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_MIR_2/variant.m3u8
 https://zabava-htlive.cdn.ngenix.net/hls/CH_MIR_4/variant.m3u8
 #EXTINF:-1 tvg-id="mir-pl7" group-title="Основные",Мир +7
 https://zabava-htlive.cdn.ngenix.net/hls/CH_MIR_7/variant.m3u8
-#EXTINF:-1 tvg-id="muztv" group-title="Основные",Муз ТВ
+#EXTINF:-1 tvg-id="muztv" group-title="Основные",МузТВ
 https://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV/variant.m3u8
-#EXTINF:-1 tvg-id="muztv-pl2" group-title="Основные",Муз ТВ +2
+#EXTINF:-1 tvg-id="muztv-pl2" group-title="Основные",МузТВ +2
 https://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV_2/variant.m3u8
-#EXTINF:-1 tvg-id="muztv-pl4" group-title="Основные",Муз ТВ +4
+#EXTINF:-1 tvg-id="muztv-pl4" group-title="Основные",МузТВ +4
 https://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV_4/variant.m3u8
-#EXTINF:-1 tvg-id="muztv-pl7" group-title="Основные",Муз ТВ +7
+#EXTINF:-1 tvg-id="muztv-pl7" group-title="Основные",МузТВ +7
 https://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV_7/variant.m3u8
 #EXTINF:-1 tvg-id="ntv" group-title="Основные",НТВ
 https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV/variant.m3u8
